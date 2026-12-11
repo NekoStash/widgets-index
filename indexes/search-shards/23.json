@@ -1,11 +1,12 @@
 {
   "shard": "23",
-  "tokenCount": 78,
+  "tokenCount": 79,
   "tokens": {
     "feeling": [
       "music"
     ],
     "hyperos": [
+      "bmw_i3_cloud",
       "business",
       "calendar-lite",
       "music",
@@ -251,6 +252,9 @@
     "需确": [
       "bmw_i3_cloud",
       "uriroute_deviceinfo"
+    ],
+    "验通": [
+      "bmw_i3_cloud"
     ]
   }
 }

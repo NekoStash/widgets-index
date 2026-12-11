@@ -1,6 +1,6 @@
 {
   "shard": "30",
-  "tokenCount": 79,
+  "tokenCount": 80,
   "tokens": {
     "equipped": [
       "music"
@@ -21,6 +21,9 @@
       "bmw_i3_cloud"
     ],
     "一屏": [
+      "bmw_i3_cloud"
+    ],
+    "上复": [
       "bmw_i3_cloud"
     ],
     "交鸣": [

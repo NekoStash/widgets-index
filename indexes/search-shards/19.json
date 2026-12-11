@@ -1,6 +1,6 @@
 {
   "shard": "19",
-  "tokenCount": 69,
+  "tokenCount": 70,
   "tokens": {
     "26": [
       "xiaoai_course_schedule"
@@ -17,6 +17,9 @@
     ],
     "max": [
       "ecotag"
+    ],
+    "os4": [
+      "bmw_i3_cloud"
     ],
     "uriroute_deviceinfo": [
       "uriroute_deviceinfo"

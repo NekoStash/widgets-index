@@ -1,6 +1,6 @@
 {
   "shard": "35",
-  "tokenCount": 58,
+  "tokenCount": 59,
   "tokens": {
     "08": [
       "bmw_i3_cloud"
@@ -87,6 +87,9 @@
       "weather"
     ],
     "己手": [
+      "bmw_i3_cloud"
+    ],
+    "已适": [
       "bmw_i3_cloud"
     ],
     "并非": [

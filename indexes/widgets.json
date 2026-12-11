@@ -25,8 +25,8 @@
     "authorName": "MicroMai",
     "authorId": "Micromai01",
     "description": "基于UriRoute修改获取My BMW车辆信息并在小米背屏展示的组件",
-    "latestReleaseTag": "v1.3",
-    "latestReleasePublishedAt": "2026-11-21T12:06:47.000Z",
+    "latestReleaseTag": "v1.4",
+    "latestReleasePublishedAt": "2026-12-11T02:33:58.000Z",
     "stars": 0
   },
   {
@@ -137,7 +137,7 @@
     "description": "A music player compatible with the Xiaomi RearScreen series. 适用于小米背屏系列的音乐播放器。",
     "latestReleaseTag": "v2.0",
     "latestReleasePublishedAt": "2026-04-07T00:38:59.000Z",
-    "stars": 9
+    "stars": 8
   },
   {
     "id": "pickup",

@@ -1,6 +1,6 @@
 {
   "shard": "3c",
-  "tokenCount": 64,
+  "tokenCount": 65,
   "tokens": {
     "anserjim": [
       "dragon_scales_clock"
@@ -87,6 +87,9 @@
       "weather"
     ],
     "复背": [
+      "bmw_i3_cloud"
+    ],
+    "复验": [
       "bmw_i3_cloud"
     ],
     "失效": [

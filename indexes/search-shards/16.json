@@ -1,6 +1,6 @@
 {
   "shard": "16",
-  "tokenCount": 58,
+  "tokenCount": 57,
   "tokens": {
     "450": [
       "weather"
@@ -155,9 +155,6 @@
     ],
     "超出两行": [
       "xiaoai_course_schedule"
-    ],
-    "跑修": [
-      "bmw_i3_cloud"
     ],
     "车型": [
       "bmw_i3_cloud"

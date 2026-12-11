@@ -1,6 +1,6 @@
 {
   "shard": "17",
-  "tokenCount": 55,
+  "tokenCount": 56,
   "tokens": {
     "11": [
       "bmw_i3_cloud"
@@ -13,6 +13,9 @@
     ],
     "上到": [
       "xiaoai_course_schedule"
+    ],
+    "上复验通过": [
+      "bmw_i3_cloud"
     ],
     "人开": [
       "bmw_i3_cloud"

@@ -1,6 +1,6 @@
 {
   "shard": "28",
-  "tokenCount": 52,
+  "tokenCount": 53,
   "tokens": {
     "ghhccghk": [
       "yadea_car_control"
@@ -73,6 +73,9 @@
     ],
     "屏分": [
       "xiaoai_course_schedule"
+    ],
+    "已适配": [
+      "bmw_i3_cloud"
     ],
     "度信": [
       "business"

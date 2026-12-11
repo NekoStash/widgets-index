@@ -1,6 +1,6 @@
 {
   "shard": "10",
-  "tokenCount": 72,
+  "tokenCount": 71,
   "tokens": {
     "burger": [
       "business"
@@ -77,9 +77,6 @@
     ],
     "定位到": [
       "business"
-    ],
-    "定时器补跑修复": [
-      "bmw_i3_cloud"
     ],
     "容的": [
       "business"
