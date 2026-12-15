@@ -1,6 +1,6 @@
 {
   "shard": "0d",
-  "tokenCount": 67,
+  "tokenCount": 69,
   "tokens": {
     "00": [
       "bmw_i3_cloud"
@@ -54,6 +54,9 @@
     "列等": [
       "calendar-lite"
     ],
+    "到数": [
+      "bmw_i3_cloud"
+    ],
     "动效": [
       "schedule_reminder",
       "weather"
@@ -90,7 +93,6 @@
       "bmw_i3_cloud"
     ],
     "屏模": [
-      "bmw_i3_cloud",
       "business",
       "uriroute_deviceinfo"
     ],
@@ -114,6 +116,9 @@
     ],
     "手搓的": [
       "calendar-lite"
+    ],
+    "指纹": [
+      "bmw_i3_cloud"
     ],
     "换为": [
       "schedule_reminder"

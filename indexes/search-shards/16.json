@@ -1,6 +1,6 @@
 {
   "shard": "16",
-  "tokenCount": 57,
+  "tokenCount": 59,
   "tokens": {
     "450": [
       "weather"
@@ -109,6 +109,9 @@
     "方车": [
       "bmw_i3_cloud"
     ],
+    "是同": [
+      "bmw_i3_cloud"
+    ],
     "有隶": [
       "bmw_i3_cloud"
     ],
@@ -172,6 +175,9 @@
       "bmw_i3_cloud"
     ],
     "闭自": [
+      "bmw_i3_cloud"
+    ],
+    "需再": [
       "bmw_i3_cloud"
     ],
     "需支持底层焦点通知与": [

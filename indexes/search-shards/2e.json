@@ -1,6 +1,6 @@
 {
   "shard": "2e",
-  "tokenCount": 62,
+  "tokenCount": 59,
   "tokens": {
     "custom": [
       "music"
@@ -43,9 +43,6 @@
     "列背": [
       "course_schedule",
       "xiaoai_course_schedule"
-    ],
-    "创建或应用一张": [
-      "bmw_i3_cloud"
     ],
     "前观": [
       "bmw_i3_cloud"
@@ -96,6 +93,9 @@
     "整点": [
       "bmw_i3_cloud"
     ],
+    "无需打开": [
+      "bmw_i3_cloud"
+    ],
     "日出": [
       "weather"
     ],
@@ -119,9 +119,6 @@
     ],
     "泡茶": [
       "business"
-    ],
-    "用仍": [
-      "bmw_i3_cloud"
     ],
     "白色": [
       "schedule_reminder",
@@ -164,9 +161,6 @@
     "路径": [
       "xiaoai_course_schedule"
     ],
-    "辆正": [
-      "bmw_i3_cloud"
-    ],
     "辑车": [
       "bmw_i3_cloud"
     ],
@@ -195,9 +189,6 @@
     ],
     "飘落": [
       "weather"
-    ],
-    "首次使用仍需确认官方登录和车辆绑定": [
-      "bmw_i3_cloud"
     ],
     "马云": [
       "bmw_i3_cloud"

@@ -1,6 +1,6 @@
 {
   "shard": "1c",
-  "tokenCount": 59,
+  "tokenCount": 61,
   "tokens": {
     "back_screen_desktop": [
       "back_screen_desktop"
@@ -54,6 +54,9 @@
     ],
     "包围": [
       "xiaoai_course_schedule"
+    ],
+    "单次提交解锁云端指令": [
+      "bmw_i3_cloud"
     ],
     "卡片提示脚本未连接": [
       "bmw_i3_cloud"
@@ -138,6 +141,9 @@
     ],
     "流相": [
       "uriroute_deviceinfo"
+    ],
+    "点一": [
+      "bmw_i3_cloud"
     ],
     "版权": [
       "dragon_scales_clock"

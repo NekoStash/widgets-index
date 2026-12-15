@@ -1,8 +1,11 @@
 {
   "shard": "29",
-  "tokenCount": 80,
+  "tokenCount": 79,
   "tokens": {
     "bmw_subsceen_card": [
+      "bmw_i3_cloud"
+    ],
+    "door": [
       "bmw_i3_cloud"
     ],
     "experience": [
@@ -54,9 +57,6 @@
       "business",
       "calendar-lite",
       "schedule_reminder"
-    ],
-    "件会": [
-      "bmw_i3_cloud"
     ],
     "件脚": [
       "bmw_i3_cloud"
@@ -130,11 +130,11 @@
     "应运": [
       "bmw_i3_cloud"
     ],
+    "建立车辆绑定并启动整点调度器与隐藏宿主": [
+      "bmw_i3_cloud"
+    ],
     "态生": [
       "calendar-lite"
-    ],
-    "持原": [
-      "bmw_i3_cloud"
     ],
     "提取版": [
       "dragon_scales_clock"
@@ -174,9 +174,6 @@
       "bmw_i3_cloud",
       "hyper-pick-up-code",
       "xiaoai_course_schedule"
-    ],
-    "次使": [
-      "bmw_i3_cloud"
     ],
     "止时": [
       "xiaoai_course_schedule"

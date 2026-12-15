@@ -1,6 +1,6 @@
 {
   "shard": "30",
-  "tokenCount": 80,
+  "tokenCount": 79,
   "tokens": {
     "equipped": [
       "music"
@@ -24,6 +24,9 @@
       "bmw_i3_cloud"
     ],
     "上复": [
+      "bmw_i3_cloud"
+    ],
+    "交解": [
       "bmw_i3_cloud"
     ],
     "交鸣": [
@@ -128,9 +131,6 @@
     "或改": [
       "weather"
     ],
-    "把配": [
-      "bmw_i3_cloud"
-    ],
     "排查": [
       "bmw_i3_cloud"
     ],
@@ -215,9 +215,6 @@
     ],
     "背屏使用的是通用模块": [
       "uriroute_deviceinfo"
-    ],
-    "脚本项目": [
-      "bmw_i3_cloud"
     ],
     "致力于丰富小米": [
       "weather"

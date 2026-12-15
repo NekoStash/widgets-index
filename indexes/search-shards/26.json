@@ -1,6 +1,6 @@
 {
   "shard": "26",
-  "tokenCount": 73,
+  "tokenCount": 75,
   "tokens": {
     "an": [
       "music"
@@ -78,7 +78,7 @@
     "兼容": [
       "business"
     ],
-    "再按下文绑定车辆": [
+    "再做": [
       "bmw_i3_cloud"
     ],
     "出可": [
@@ -130,6 +130,9 @@
     "或被": [
       "bmw_i3_cloud"
     ],
+    "才通": [
+      "bmw_i3_cloud"
+    ],
     "打造": [
       "schedule_reminder"
     ],
@@ -144,9 +147,6 @@
     ],
     "时之": [
       "xiaoai_course_schedule"
-    ],
-    "本安": [
-      "bmw_i3_cloud"
     ],
     "机息": [
       "bmw_i3_cloud"
@@ -186,6 +186,9 @@
     "的动态放行不够": [
       "xiaoai_course_schedule"
     ],
+    "的发": [
+      "bmw_i3_cloud"
+    ],
     "的坑": [
       "xiaoai_course_schedule"
     ],
@@ -220,6 +223,9 @@
     ],
     "航线": [
       "yuzhouhangxian"
+    ],
+    "装如": [
+      "bmw_i3_cloud"
     ],
     "解析": [
       "business",

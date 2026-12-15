@@ -1,6 +1,6 @@
 {
   "shard": "2b",
-  "tokenCount": 73,
+  "tokenCount": 72,
   "tokens": {
     "alpha": [
       "xiaoai_course_schedule"
@@ -20,11 +20,17 @@
     "个整": [
       "bmw_i3_cloud"
     ],
+    "之后无需再做其他设置": [
+      "bmw_i3_cloud"
+    ],
     "二": [
       "hyper-pick-up-code"
     ],
     "云朵": [
       "weather"
+    ],
+    "云端下载安装使用的也是同一个包": [
+      "bmw_i3_cloud"
     ],
     "云端初始化与阶段检查": [
       "bmw_i3_cloud"
@@ -34,9 +40,6 @@
     ],
     "从官": [
       "dragon_scales_clock"
-    ],
-    "保持": [
-      "bmw_i3_cloud"
     ],
     "保留字段": [
       "xiaoai_course_schedule"
@@ -54,10 +57,14 @@
       "xiaoai_course_schedule"
     ],
     "到车": [
+      "bmw_i3_cloud",
       "yadea_car_control"
     ],
     "动回": [
       "business"
+    ],
+    "单次提交锁车云端指令": [
+      "bmw_i3_cloud"
     ],
     "原控": [
       "bmw_i3_cloud"
@@ -74,9 +81,6 @@
       "calendar-lite"
     ],
     "大小": [
-      "bmw_i3_cloud"
-    ],
-    "定的": [
       "bmw_i3_cloud"
     ],
     "帧率降至": [
@@ -101,9 +105,6 @@
     ],
     "放器": [
       "music"
-    ],
-    "放在": [
-      "bmw_i3_cloud"
     ],
     "数学": [
       "calendar-lite"
@@ -146,9 +147,6 @@
     ],
     "烧屏": [
       "calendar-lite"
-    ],
-    "片可": [
-      "bmw_i3_cloud"
     ],
     "片是": [
       "bmw_i3_cloud"

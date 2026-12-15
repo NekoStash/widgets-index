@@ -1,6 +1,6 @@
 {
   "shard": "12",
-  "tokenCount": 61,
+  "tokenCount": 60,
   "tokens": {
     "一点": [
       "business"
@@ -74,9 +74,6 @@
       "calendar-lite",
       "weather"
     ],
-    "地安": [
-      "bmw_i3_cloud"
-    ],
     "外屏": [
       "schedule_reminder"
     ],
@@ -90,6 +87,12 @@
       "xiaoai_course_schedule"
     ],
     "屏官": [
+      "bmw_i3_cloud"
+    ],
+    "并启": [
+      "bmw_i3_cloud"
+    ],
+    "建立": [
       "bmw_i3_cloud"
     ],
     "录或": [
@@ -137,9 +140,6 @@
     "澎湃记": [
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi"
-    ],
-    "版发": [
-      "bmw_i3_cloud"
     ],
     "现有": [
       "business"
@@ -202,9 +202,6 @@
     ],
     "阿姨": [
       "business"
-    ],
-    "项目名改变后": [
-      "bmw_i3_cloud"
     ],
     "飞大": [
       "disordered-clock"

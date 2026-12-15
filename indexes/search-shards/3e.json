@@ -1,6 +1,6 @@
 {
   "shard": "3e",
-  "tokenCount": 72,
+  "tokenCount": 69,
   "tokens": {
     "296px": [
       "xiaoai_course_schedule"
@@ -19,6 +19,9 @@
     ],
     "pull": [
       "weather"
+    ],
+    "release": [
+      "bmw_i3_cloud"
     ],
     "xiaoai-course-backscreen": [
       "xiaoai_course_schedule"
@@ -44,9 +47,6 @@
     "为微件添加新的天气状态动效": [
       "weather"
     ],
-    "主提": [
-      "bmw_i3_cloud"
-    ],
     "二次": [
       "business"
     ],
@@ -71,9 +71,6 @@
       "calendar-lite"
     ],
     "到期和缓存同步时间": [
-      "bmw_i3_cloud"
-    ],
-    "包把": [
       "bmw_i3_cloud"
     ],
     "及字": [
@@ -125,9 +122,6 @@
     ],
     "并非生硬地写死": [
       "calendar-lite"
-    ],
-    "应按": [
-      "bmw_i3_cloud"
     ],
     "应用下的": [
       "uriroute_deviceinfo"
@@ -195,9 +189,6 @@
       "xiaoai_course_schedule"
     ],
     "车型自定义车控": [
-      "bmw_i3_cloud"
-    ],
-    "途安": [
       "bmw_i3_cloud"
     ],
     "通过": [

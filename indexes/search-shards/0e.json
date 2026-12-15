@@ -1,6 +1,6 @@
 {
   "shard": "0e",
-  "tokenCount": 78,
+  "tokenCount": 82,
   "tokens": {
     "deliver": [
       "music"
@@ -16,6 +16,9 @@
     ],
     "一步": [
       "disordered-clock"
+    ],
+    "个文": [
+      "bmw_i3_cloud"
     ],
     "主无": [
       "bmw_i3_cloud"
@@ -139,6 +142,9 @@
     "持胶": [
       "ecotag"
     ],
+    "接通": [
+      "bmw_i3_cloud"
+    ],
     "握外": [
       "business"
     ],
@@ -159,6 +165,9 @@
     ],
     "极其": [
       "weather"
+    ],
+    "果卡": [
+      "bmw_i3_cloud"
     ],
     "查脚": [
       "bmw_i3_cloud"
@@ -183,7 +192,6 @@
     ],
     "添加": [
       "app_widget",
-      "bmw_i3_cloud",
       "business",
       "weather"
     ],
@@ -206,6 +214,9 @@
       "mishare",
       "pickup",
       "schedule_reminder"
+    ],
+    "看到": [
+      "bmw_i3_cloud"
     ],
     "突时": [
       "bmw_i3_cloud"

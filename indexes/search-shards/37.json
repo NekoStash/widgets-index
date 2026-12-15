@@ -1,6 +1,6 @@
 {
   "shard": "37",
-  "tokenCount": 61,
+  "tokenCount": 62,
   "tokens": {
     "extracts": [
       "music"
@@ -16,9 +16,6 @@
       "app_widget"
     ],
     "releases": [
-      "bmw_i3_cloud"
-    ],
-    "下文": [
       "bmw_i3_cloud"
     ],
     "不占普通桌面或负一屏面积": [
@@ -48,6 +45,9 @@
     ],
     "制的": [
       "business"
+    ],
+    "刷新授权": [
+      "bmw_i3_cloud"
     ],
     "副标题文字": [
       "ecotag"
@@ -120,6 +120,9 @@
     ],
     "属背": [
       "weather"
+    ],
+    "并启动整点调度器和隐藏宿主": [
+      "bmw_i3_cloud"
     ],
     "应与": [
       "calendar-lite"

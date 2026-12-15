@@ -24,6 +24,9 @@
     "whenever": [
       "music"
     ],
+    "不打": [
+      "bmw_i3_cloud"
+    ],
     "不控车": [
       "bmw_i3_cloud"
     ],
@@ -49,9 +52,6 @@
     ],
     "做了": [
       "kingxv"
-    ],
-    "允许需要的": [
-      "bmw_i3_cloud"
     ],
     "分割": [
       "xiaoai_course_schedule"
@@ -80,9 +80,6 @@
     ],
     "备续": [
       "weather"
-    ],
-    "并使用固定的本地项目路由": [
-      "bmw_i3_cloud"
     ],
     "并暂": [
       "weather"
@@ -113,6 +110,9 @@
     ],
     "控操": [
       "yadea_car_control"
+    ],
+    "新令": [
+      "bmw_i3_cloud"
     ],
     "显示今日步数": [
       "ecotag"

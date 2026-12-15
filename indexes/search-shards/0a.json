@@ -1,6 +1,6 @@
 {
   "shard": "0a",
-  "tokenCount": 62,
+  "tokenCount": 64,
   "tokens": {
     "art": [
       "music"
@@ -11,6 +11,9 @@
     ],
     "native": [
       "music"
+    ],
+    "一个文件": [
+      "bmw_i3_cloud"
     ],
     "下的": [
       "uriroute_deviceinfo"
@@ -35,9 +38,6 @@
     ],
     "例的": [
       "business"
-    ],
-    "先改": [
-      "bmw_i3_cloud"
     ],
     "兜底": [
       "bmw_i3_cloud"
@@ -88,6 +88,9 @@
       "business",
       "hyper-pick-up-code-reareye-xiaomi",
       "weather"
+    ],
+    "弹出": [
+      "bmw_i3_cloud"
     ],
     "录放": [
       "weather"
@@ -211,6 +214,9 @@
     ],
     "餐码": [
       "pickup"
+    ],
+    "首次安装没读到数据时": [
+      "bmw_i3_cloud"
     ]
   }
 }

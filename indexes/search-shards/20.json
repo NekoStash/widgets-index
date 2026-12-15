@@ -1,6 +1,6 @@
 {
   "shard": "20",
-  "tokenCount": 70,
+  "tokenCount": 68,
   "tokens": {
     "folme": [
       "business",
@@ -101,9 +101,6 @@
     "并利": [
       "schedule_reminder"
     ],
-    "店收": [
-      "bmw_i3_cloud"
-    ],
     "建重": [
       "bmw_i3_cloud"
     ],
@@ -118,9 +115,6 @@
     ],
     "手只": [
       "xiaoai_course_schedule"
-    ],
-    "按各": [
-      "bmw_i3_cloud"
     ],
     "控车": [
       "bmw_i3_cloud"

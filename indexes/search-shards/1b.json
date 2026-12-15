@@ -1,6 +1,6 @@
 {
   "shard": "1b",
-  "tokenCount": 62,
+  "tokenCount": 65,
   "tokens": {
     "adaption": [
       "schedule_reminder"
@@ -104,6 +104,9 @@
     "原样": [
       "xiaoai_course_schedule"
     ],
+    "取到": [
+      "bmw_i3_cloud"
+    ],
     "只认": [
       "xiaoai_course_schedule"
     ],
@@ -111,6 +114,9 @@
       "kingxv"
     ],
     "号可": [
+      "bmw_i3_cloud"
+    ],
+    "器与": [
       "bmw_i3_cloud"
     ],
     "地时": [
@@ -123,6 +129,7 @@
       "bmw_i3_cloud"
     ],
     "如果": [
+      "bmw_i3_cloud",
       "business",
       "calendar-lite",
       "kingxv",
@@ -149,6 +156,9 @@
     "应脚": [
       "bmw_i3_cloud"
     ],
+    "或数": [
+      "bmw_i3_cloud"
+    ],
     "手搓": [
       "calendar-lite"
     ],
@@ -172,9 +182,6 @@
       "yadea_car_control"
     ],
     "方续": [
-      "bmw_i3_cloud"
-    ],
-    "时提": [
       "bmw_i3_cloud"
     ],
     "晴空": [
@@ -204,6 +211,9 @@
       "ecotag",
       "uriroute_deviceinfo",
       "yuzhouhangxian"
+    ],
+    "端指": [
+      "bmw_i3_cloud"
     ],
     "背屏个性化": [
       "xiaoai_course_schedule"

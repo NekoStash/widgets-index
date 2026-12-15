@@ -1,6 +1,6 @@
 {
   "shard": "2c",
-  "tokenCount": 65,
+  "tokenCount": 66,
   "tokens": {
     "56327": [
       "bmw_i3_cloud"
@@ -41,6 +41,9 @@
     ],
     "件中": [
       "uriroute_deviceinfo"
+    ],
+    "份验": [
+      "bmw_i3_cloud"
     ],
     "使用方法": [
       "mishare",
@@ -125,6 +128,9 @@
     "无白名单": [
       "hyper-pick-up-code-reareye-xiaomi"
     ],
+    "权或": [
+      "bmw_i3_cloud"
+    ],
     "染视": [
       "weather"
     ],
@@ -153,9 +159,6 @@
     ],
     "知规": [
       "xiaoai_course_schedule"
-    ],
-    "示安": [
-      "bmw_i3_cloud"
     ],
     "等开": [
       "weather"

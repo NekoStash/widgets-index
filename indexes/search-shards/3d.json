@@ -1,6 +1,6 @@
 {
   "shard": "3d",
-  "tokenCount": 74,
+  "tokenCount": 73,
   "tokens": {
     "bmw": [
       "bmw_i3_cloud"
@@ -45,9 +45,6 @@
     ],
     "倾城": [
       "ecotag"
-    ],
-    "入口导入同一份": [
-      "bmw_i3_cloud"
     ],
     "关闭": [
       "bmw_i3_cloud"
@@ -129,9 +126,6 @@
     "恢复背屏整点查询": [
       "bmw_i3_cloud"
     ],
-    "按下": [
-      "bmw_i3_cloud"
-    ],
     "按手": [
       "bmw_i3_cloud"
     ],
@@ -187,6 +181,9 @@
     ],
     "统要": [
       "business"
+    ],
+    "背屏点击后直接通过云端指令提交": [
+      "bmw_i3_cloud"
     ],
     "落摇": [
       "weather"

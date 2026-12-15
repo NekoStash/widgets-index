@@ -1,6 +1,6 @@
 {
   "shard": "0f",
-  "tokenCount": 63,
+  "tokenCount": 62,
   "tokens": {
     "reminder": [
       "schedule_reminder"
@@ -12,6 +12,7 @@
       "bmw_i3_cloud"
     ],
     "主屏": [
+      "bmw_i3_cloud",
       "business"
     ],
     "于组": [
@@ -160,9 +161,6 @@
     ],
     "自动识别外卖品牌并加载专属视觉资产": [
       "business"
-    ],
-    "自用": [
-      "bmw_i3_cloud"
     ],
     "行显": [
       "bmw_i3_cloud"

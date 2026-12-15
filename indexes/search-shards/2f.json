@@ -1,6 +1,6 @@
 {
   "shard": "2f",
-  "tokenCount": 56,
+  "tokenCount": 53,
   "tokens": {
     "active": [
       "music"
@@ -62,9 +62,6 @@
     "创意": [
       "yuzhouhangxian"
     ],
-    "到脚": [
-      "bmw_i3_cloud"
-    ],
     "刷新率降至": [
       "business"
     ],
@@ -78,9 +75,6 @@
       "ecotag"
     ],
     "号权": [
-      "bmw_i3_cloud"
-    ],
-    "地脚": [
       "bmw_i3_cloud"
     ],
     "奖作": [
@@ -98,6 +92,9 @@
     "已开机": [
       "yadea_car_control"
     ],
+    "布文": [
+      "bmw_i3_cloud"
+    ],
     "常渲": [
       "weather"
     ],
@@ -112,9 +109,6 @@
       "course_schedule",
       "xiaoai_course_schedule"
     ],
-    "方流": [
-      "bmw_i3_cloud"
-    ],
     "有云": [
       "weather"
     ],
@@ -125,9 +119,6 @@
       "bmw_i3_cloud"
     ],
     "本地外观读取的兜底轮询间隔为": [
-      "bmw_i3_cloud"
-    ],
-    "本放": [
       "bmw_i3_cloud"
     ],
     "权过": [

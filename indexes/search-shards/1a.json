@@ -1,6 +1,6 @@
 {
   "shard": "1a",
-  "tokenCount": 77,
+  "tokenCount": 74,
   "tokens": {
     "current": [
       "music"
@@ -29,9 +29,6 @@
     ],
     "与路": [
       "xiaoai_course_schedule"
-    ],
-    "两种": [
-      "bmw_i3_cloud"
     ],
     "之间": [
       "xiaoai_course_schedule"
@@ -129,9 +126,6 @@
       "schedule_reminder",
       "weather"
     ],
-    "录后": [
-      "bmw_i3_cloud"
-    ],
     "授权与隐藏官方组件": [
       "bmw_i3_cloud"
     ],
@@ -220,9 +214,6 @@
       "bmw_i3_cloud"
     ],
     "计划": [
-      "bmw_i3_cloud"
-    ],
-    "请先": [
       "bmw_i3_cloud"
     ],
     "超级岛": [

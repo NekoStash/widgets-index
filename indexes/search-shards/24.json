@@ -1,6 +1,6 @@
 {
   "shard": "24",
-  "tokenCount": 54,
+  "tokenCount": 55,
   "tokens": {
     "98": [
       "xiaoai_course_schedule"
@@ -47,9 +47,6 @@
     "块通": [
       "business"
     ],
-    "套脚": [
-      "bmw_i3_cloud"
-    ],
     "安全": [
       "calendar-lite",
       "schedule_reminder"
@@ -92,9 +89,6 @@
     "有": [
       "kingxv"
     ],
-    "本地包把配套脚本放在根目录": [
-      "bmw_i3_cloud"
-    ],
     "此广": [
       "yadea_car_control"
     ],
@@ -107,11 +101,17 @@
     "留默": [
       "bmw_i3_cloud"
     ],
+    "的也": [
+      "bmw_i3_cloud"
+    ],
     "的原": [
       "schedule_reminder"
     ],
     "的星": [
       "yuzhouhangxian"
+    ],
+    "示没": [
+      "bmw_i3_cloud"
     ],
     "等": [
       "calendar-lite"
@@ -160,6 +160,9 @@
     ],
     "雪花": [
       "weather"
+    ],
+    "需打": [
+      "bmw_i3_cloud"
     ],
     "需要查看组件脚本时": [
       "bmw_i3_cloud"

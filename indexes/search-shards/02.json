@@ -2,6 +2,9 @@
   "shard": "02",
   "tokenCount": 68,
   "tokens": {
+    "lock": [
+      "bmw_i3_cloud"
+    ],
     "skip": [
       "music"
     ],
@@ -115,7 +118,7 @@
     "已解": [
       "yadea_car_control"
     ],
-    "并使": [
+    "并应用到背屏卡片": [
       "bmw_i3_cloud"
     ],
     "建议使用横向透明": [
@@ -139,9 +142,6 @@
     "时长": [
       "bmw_i3_cloud",
       "ecotag"
-    ],
-    "本版发布并被商店收录后": [
-      "bmw_i3_cloud"
     ],
     "条通": [
       "xiaoai_course_schedule"

@@ -1,6 +1,6 @@
 {
   "shard": "23",
-  "tokenCount": 79,
+  "tokenCount": 83,
   "tokens": {
     "feeling": [
       "music"
@@ -26,6 +26,9 @@
     ],
     "zero": [
       "calendar-lite"
+    ],
+    "一键": [
+      "bmw_i3_cloud"
     ],
     "下主": [
       "business"
@@ -82,6 +85,9 @@
     "只在自己手机上填写": [
       "bmw_i3_cloud"
     ],
+    "后无": [
+      "bmw_i3_cloud"
+    ],
     "和脚": [
       "bmw_i3_cloud"
     ],
@@ -121,6 +127,9 @@
     "底部橙色": [
       "xiaoai_course_schedule"
     ],
+    "度器": [
+      "bmw_i3_cloud"
+    ],
     "开启自定义图片并保存": [
       "bmw_i3_cloud"
     ],
@@ -145,6 +154,9 @@
     ],
     "星期": [
       "calendar-lite"
+    ],
+    "是路": [
+      "bmw_i3_cloud"
     ],
     "显示汽车名称": [
       "bmw_i3_cloud"
@@ -250,7 +262,6 @@
       "xiaoai_course_schedule"
     ],
     "需确": [
-      "bmw_i3_cloud",
       "uriroute_deviceinfo"
     ],
     "验通": [

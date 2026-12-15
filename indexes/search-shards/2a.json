@@ -1,6 +1,6 @@
 {
   "shard": "2a",
-  "tokenCount": 70,
+  "tokenCount": 71,
   "tokens": {
     "12": [
       "bmw_i3_cloud",
@@ -39,9 +39,6 @@
     "与使": [
       "bmw_i3_cloud"
     ],
-    "两种包应按各自用途安装": [
-      "bmw_i3_cloud"
-    ],
     "个专": [
       "calendar-lite",
       "schedule_reminder"
@@ -74,6 +71,9 @@
       "schedule_reminder",
       "weather"
     ],
+    "刷新令牌": [
+      "bmw_i3_cloud"
+    ],
     "取标": [
       "business"
     ],
@@ -85,9 +85,6 @@
       "hyper-pick-up-code"
     ],
     "在对": [
-      "bmw_i3_cloud"
-    ],
-    "在根": [
       "bmw_i3_cloud"
     ],
     "复制": [
@@ -186,6 +183,9 @@
     "统开": [
       "ecotag"
     ],
+    "背屏点击后在主屏弹出系统身份验证": [
+      "bmw_i3_cloud"
+    ],
     "能识": [
       "calendar-lite"
     ],
@@ -234,6 +234,9 @@
     ],
     "面下": [
       "yuzhouhangxian"
+    ],
+    "首次安装如果卡片提示没有授权或数据未读取到": [
+      "bmw_i3_cloud"
     ]
   }
 }

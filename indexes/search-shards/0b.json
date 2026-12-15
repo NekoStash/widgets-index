@@ -1,6 +1,6 @@
 {
   "shard": "0b",
-  "tokenCount": 67,
+  "tokenCount": 66,
   "tokens": {
     "15": [
       "weather"
@@ -25,6 +25,9 @@
       "business"
     ],
     "义名": [
+      "bmw_i3_cloud"
+    ],
+    "云端下载安装都用同一个包": [
       "bmw_i3_cloud"
     ],
     "从相": [
@@ -54,12 +57,6 @@
     ],
     "动显": [
       "ecotag"
-    ],
-    "原文": [
-      "bmw_i3_cloud"
-    ],
-    "变后": [
-      "bmw_i3_cloud"
     ],
     "号星": [
       "calendar-lite"

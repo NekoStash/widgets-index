@@ -1,6 +1,6 @@
 {
   "shard": "09",
-  "tokenCount": 68,
+  "tokenCount": 69,
   "tokens": {
     "31": [
       "calendar-lite"
@@ -56,6 +56,9 @@
     ],
     "动判": [
       "calendar-lite"
+    ],
+    "动唤": [
+      "bmw_i3_cloud"
     ],
     "化会": [
       "bmw_i3_cloud"

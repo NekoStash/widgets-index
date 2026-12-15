@@ -1,6 +1,6 @@
 {
   "shard": "1e",
-  "tokenCount": 90,
+  "tokenCount": 89,
   "tokens": {
     "artist": [
       "music"
@@ -161,9 +161,6 @@
     "排队": [
       "bmw_i3_cloud"
     ],
-    "改回": [
-      "bmw_i3_cloud"
-    ],
     "无倒计时时缩到教室行下方": [
       "xiaoai_course_schedule"
     ],
@@ -235,9 +232,6 @@
       "bmw_i3_cloud",
       "xiaoai_course_schedule"
     ],
-    "等后": [
-      "bmw_i3_cloud"
-    ],
     "管理": [
       "bmw_i3_cloud",
       "hyper-pick-up-code",
@@ -270,12 +264,12 @@
     "认这": [
       "bmw_i3_cloud"
     ],
+    "读到": [
+      "bmw_i3_cloud"
+    ],
     "课程": [
       "course_schedule",
       "xiaoai_course_schedule"
-    ],
-    "跳转前屏": [
-      "bmw_i3_cloud"
     ],
     "锁车": [
       "bmw_i3_cloud",
@@ -289,6 +283,9 @@
     ],
     "须走": [
       "xiaoai_course_schedule"
+    ],
+    "验证": [
+      "bmw_i3_cloud"
     ]
   }
 }

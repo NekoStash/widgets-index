@@ -1,6 +1,6 @@
 {
   "shard": "27",
-  "tokenCount": 74,
+  "tokenCount": 75,
   "tokens": {
     "02": [
       "bmw_i3_cloud"
@@ -45,6 +45,9 @@
     "不包": [
       "bmw_i3_cloud"
     ],
+    "不跳转": [
+      "bmw_i3_cloud"
+    ],
     "与背": [
       "business"
     ],
@@ -76,9 +79,6 @@
     ],
     "只占": [
       "xiaoai_course_schedule"
-    ],
-    "只导入模板不会同时完成本地脚本安装": [
-      "bmw_i3_cloud"
     ],
     "右上角为超级小爱图标": [
       "xiaoai_course_schedule"
@@ -136,14 +136,14 @@
     "局挂": [
       "bmw_i3_cloud"
     ],
+    "并应": [
+      "bmw_i3_cloud"
+    ],
     "并执行显式重新绑定": [
       "bmw_i3_cloud"
     ],
     "度预": [
       "xiaoai_course_schedule"
-    ],
-    "待初": [
-      "bmw_i3_cloud"
     ],
     "提醒": [
       "schedule_reminder",
@@ -182,6 +182,9 @@
     "浅蓝": [
       "schedule_reminder"
     ],
+    "点一下即可": [
+      "bmw_i3_cloud"
+    ],
     "牌并": [
       "business"
     ],
@@ -203,9 +206,6 @@
       "music",
       "weather",
       "yuzhouhangxian"
-    ],
-    "种包": [
-      "bmw_i3_cloud"
     ],
     "程字": [
       "xiaoai_course_schedule"
@@ -252,6 +252,9 @@
       "bmw_i3_cloud",
       "kingxv",
       "yadea_car_control"
+    ],
+    "锁云": [
+      "bmw_i3_cloud"
     ],
     "需求": [
       "weather"

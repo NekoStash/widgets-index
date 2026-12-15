@@ -1,6 +1,6 @@
 {
   "shard": "36",
-  "tokenCount": 64,
+  "tokenCount": 63,
   "tokens": {
     "30": [
       "calendar-lite",
@@ -35,6 +35,9 @@
     "为遮挡区": [
       "xiaoai_course_schedule"
     ],
+    "交锁": [
+      "bmw_i3_cloud"
+    ],
     "件添": [
       "weather"
     ],
@@ -58,9 +61,6 @@
     ],
     "号的": [
       "calendar-lite"
-    ],
-    "器若": [
-      "bmw_i3_cloud"
     ],
     "在不同物理状态下完美对齐": [
       "weather"
@@ -173,9 +173,6 @@
     ],
     "秒切": [
       "calendar-lite"
-    ],
-    "称保": [
-      "bmw_i3_cloud"
     ],
     "系统将自动回退至默认样式": [
       "business"

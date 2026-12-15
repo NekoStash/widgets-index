@@ -28,6 +28,9 @@
     "一定": [
       "bmw_i3_cloud"
     ],
+    "下载唯一的发布文件": [
+      "bmw_i3_cloud"
+    ],
     "不同于传统的静态插件": [
       "schedule_reminder"
     ],
@@ -54,9 +57,6 @@
     ],
     "务让": [
       "xiaoai_course_schedule"
-    ],
-    "包包": [
-      "bmw_i3_cloud"
     ],
     "叉淡": [
       "schedule_reminder"
@@ -123,9 +123,6 @@
     "时同": [
       "business"
     ],
-    "时完": [
-      "bmw_i3_cloud"
-    ],
     "时掌": [
       "business"
     ],
@@ -162,6 +159,9 @@
       "schedule_reminder",
       "weather",
       "xiaoai_course_schedule"
+    ],
+    "统身": [
+      "bmw_i3_cloud"
     ],
     "试页": [
       "bmw_i3_cloud"

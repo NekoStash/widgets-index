@@ -1,6 +1,6 @@
 {
   "shard": "33",
-  "tokenCount": 68,
+  "tokenCount": 71,
   "tokens": {
     "24": [
       "xiaoai_course_schedule"
@@ -61,9 +61,6 @@
     ],
     "号字": [
       "xiaoai_course_schedule"
-    ],
-    "名改": [
-      "bmw_i3_cloud"
     ],
     "后台": [
       "bmw_i3_cloud"
@@ -162,6 +159,9 @@
     "知品": [
       "business"
     ],
+    "确认已登录": [
+      "bmw_i3_cloud"
+    ],
     "确运": [
       "bmw_i3_cloud"
     ],
@@ -193,6 +193,12 @@
       "bmw_i3_cloud",
       "yuzhouhangxian"
     ],
+    "装没": [
+      "bmw_i3_cloud"
+    ],
+    "解锁云指令与一键刷新授权": [
+      "bmw_i3_cloud"
+    ],
     "许焦": [
       "xiaoai_course_schedule"
     ],
@@ -201,6 +207,9 @@
     ],
     "该壁": [
       "dragon_scales_clock"
+    ],
+    "载安": [
+      "bmw_i3_cloud"
     ],
     "运行环境": [
       "weather"

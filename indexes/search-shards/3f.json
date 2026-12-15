@@ -1,6 +1,6 @@
 {
   "shard": "3f",
-  "tokenCount": 64,
+  "tokenCount": 65,
   "tokens": {
     "20": [
       "ecotag",
@@ -44,9 +44,6 @@
       "mishare",
       "pickup",
       "schedule_reminder"
-    ],
-    "云端安装": [
-      "bmw_i3_cloud"
     ],
     "仅接": [
       "hyper-pick-up-code-reareye-xiaomi"
@@ -93,6 +90,12 @@
     ],
     "同于": [
       "schedule_reminder"
+    ],
+    "同步授权": [
+      "bmw_i3_cloud"
+    ],
+    "后直": [
+      "bmw_i3_cloud"
     ],
     "命名": [
       "bmw_i3_cloud",
@@ -145,6 +148,9 @@
     "模板文件路径": [
       "xiaoai_course_schedule"
     ],
+    "次安": [
+      "bmw_i3_cloud"
+    ],
     "比度": [
       "schedule_reminder"
     ],
@@ -167,9 +173,6 @@
     ],
     "视障": [
       "weather"
-    ],
-    "等待初始化": [
-      "bmw_i3_cloud"
     ],
     "粒子": [
       "weather"

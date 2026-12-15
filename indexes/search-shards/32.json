@@ -87,6 +87,9 @@
     "时透": [
       "calendar-lite"
     ],
+    "未读": [
+      "bmw_i3_cloud"
+    ],
     "本位": [
       "bmw_i3_cloud"
     ],
@@ -110,9 +113,6 @@
       "calendar-lite"
     ],
     "用绑": [
-      "bmw_i3_cloud"
-    ],
-    "由官方流程操作": [
       "bmw_i3_cloud"
     ],
     "目录说明": [
@@ -145,13 +145,13 @@
     "车速": [
       "yadea_car_control"
     ],
-    "转前": [
-      "bmw_i3_cloud"
-    ],
     "适用于小米背屏系列的天气小组件": [
       "weather"
     ],
     "避免手动混合不同版本的模板和脚本": [
+      "bmw_i3_cloud"
+    ],
+    "键刷": [
       "bmw_i3_cloud"
     ],
     "驱动的设备资讯模块": [

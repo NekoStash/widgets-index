@@ -1,6 +1,6 @@
 {
   "shard": "15",
-  "tokenCount": 61,
+  "tokenCount": 63,
   "tokens": {
     "35": [
       "xiaoai_course_schedule"
@@ -26,6 +26,9 @@
     "sub": [
       "schedule_reminder"
     ],
+    "unlock": [
+      "bmw_i3_cloud"
+    ],
     "下落": [
       "weather"
     ],
@@ -48,9 +51,6 @@
     ],
     "会出": [
       "xiaoai_course_schedule"
-    ],
-    "供配": [
-      "bmw_i3_cloud"
     ],
     "制放": [
       "xiaoai_course_schedule"
@@ -97,14 +97,14 @@
     "并放": [
       "business"
     ],
+    "建立车辆绑定": [
+      "bmw_i3_cloud"
+    ],
     "引擎丝滑恢复": [
       "weather"
     ],
     "打底": [
       "calendar-lite"
-    ],
-    "文绑": [
-      "bmw_i3_cloud"
     ],
     "时显": [
       "bmw_i3_cloud"
@@ -128,6 +128,9 @@
     ],
     "沪上": [
       "business"
+    ],
+    "点调": [
+      "bmw_i3_cloud"
     ],
     "爷爷不泡茶": [
       "business"
@@ -185,6 +188,9 @@
       "calendar-lite"
     ],
     "辆后": [
+      "bmw_i3_cloud"
+    ],
+    "过云": [
       "bmw_i3_cloud"
     ],
     "重启": [

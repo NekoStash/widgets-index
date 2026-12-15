@@ -1,6 +1,6 @@
 {
   "shard": "3a",
-  "tokenCount": 74,
+  "tokenCount": 71,
   "tokens": {
     "01": [
       "bmw_i3_cloud"
@@ -35,6 +35,9 @@
     "他具": [
       "weather"
     ],
+    "会自动唤起": [
+      "bmw_i3_cloud"
+    ],
     "位细": [
       "xiaoai_course_schedule"
     ],
@@ -67,9 +70,6 @@
     "动按": [
       "app_widget"
     ],
-    "卡片可能找不到脚本": [
-      "bmw_i3_cloud"
-    ],
     "及其他搭载背屏模块的": [
       "business"
     ],
@@ -77,9 +77,6 @@
       "kingxv"
     ],
     "唯一": [
-      "bmw_i3_cloud"
-    ],
-    "回原": [
       "bmw_i3_cloud"
     ],
     "图片没有变化": [
@@ -184,13 +181,7 @@
     "的群友": [
       "disordered-clock"
     ],
-    "目路": [
-      "bmw_i3_cloud"
-    ],
     "确启": [
-      "bmw_i3_cloud"
-    ],
-    "等后缀": [
       "bmw_i3_cloud"
     ],
     "简洁": [

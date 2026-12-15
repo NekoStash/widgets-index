@@ -1,6 +1,6 @@
 {
   "shard": "21",
-  "tokenCount": 72,
+  "tokenCount": 73,
   "tokens": {
     "car": [
       "yadea_car_control"
@@ -24,7 +24,7 @@
     "主题显示名": [
       "ecotag"
     ],
-    "云端下载": [
+    "云指": [
       "bmw_i3_cloud"
     ],
     "任务": [
@@ -37,6 +37,9 @@
       "schedule_reminder"
     ],
     "使用空调": [
+      "bmw_i3_cloud"
+    ],
+    "做其": [
       "bmw_i3_cloud"
     ],
     "前代": [
@@ -80,6 +83,9 @@
       "business",
       "weather"
     ],
+    "定并": [
+      "bmw_i3_cloud"
+    ],
     "定时": [
       "bmw_i3_cloud"
     ],
@@ -88,9 +94,6 @@
     ],
     "并渲": [
       "weather"
-    ],
-    "建或": [
-      "bmw_i3_cloud"
     ],
     "录下": [
       "business",
@@ -228,6 +231,7 @@
       "business"
     ],
     "这是": [
+      "bmw_i3_cloud",
       "calendar-lite",
       "schedule_reminder",
       "weather"

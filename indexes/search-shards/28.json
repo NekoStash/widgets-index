@@ -1,6 +1,6 @@
 {
   "shard": "28",
-  "tokenCount": 53,
+  "tokenCount": 54,
   "tokens": {
     "ghhccghk": [
       "yadea_car_control"
@@ -27,11 +27,11 @@
     "与模块的字段契约": [
       "xiaoai_course_schedule"
     ],
+    "个包": [
+      "bmw_i3_cloud"
+    ],
     "了极": [
       "weather"
-    ],
-    "云端包包含": [
-      "bmw_i3_cloud"
     ],
     "今日": [
       "ecotag"
@@ -68,11 +68,17 @@
       "calendar-lite",
       "schedule_reminder"
     ],
+    "密码": [
+      "bmw_i3_cloud"
+    ],
     "对背": [
       "weather"
     ],
     "屏分": [
       "xiaoai_course_schedule"
+    ],
+    "屏密": [
+      "bmw_i3_cloud"
     ],
     "已适配": [
       "bmw_i3_cloud"
@@ -124,9 +130,6 @@
     ],
     "画面": [
       "yuzhouhangxian"
-    ],
-    "确认当前登录和车辆正确": [
-      "bmw_i3_cloud"
     ],
     "确选": [
       "bmw_i3_cloud"

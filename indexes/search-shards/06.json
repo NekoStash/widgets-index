@@ -1,6 +1,6 @@
 {
   "shard": "06",
-  "tokenCount": 76,
+  "tokenCount": 75,
   "tokens": {
     "power": [
       "music"
@@ -11,14 +11,14 @@
     "xposed": [
       "course_schedule"
     ],
-    "一份": [
-      "bmw_i3_cloud"
-    ],
     "上线": [
       "yuzhouhangxian"
     ],
     "上阿": [
       "business"
+    ],
+    "与商店": [
+      "bmw_i3_cloud"
     ],
     "与此应用无关": [
       "hyper-pick-up-code-reareye-xiaomi"
@@ -38,9 +38,6 @@
     ],
     "了进": [
       "disordered-clock"
-    ],
-    "云端组件会同时提供配套脚本": [
-      "bmw_i3_cloud"
     ],
     "亮打": [
       "calendar-lite"
@@ -109,9 +106,6 @@
     ],
     "帧": [
       "calendar-lite"
-    ],
-    "并被": [
-      "bmw_i3_cloud"
     ],
     "度逻": [
       "business"
@@ -219,6 +213,9 @@
       "uriroute_deviceinfo"
     ],
     "脚本和模板配置能力": [
+      "bmw_i3_cloud"
+    ],
+    "要修": [
       "bmw_i3_cloud"
     ],
     "要先赋字符串变量再": [
