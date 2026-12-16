@@ -1,6 +1,6 @@
 {
   "shard": "2f",
-  "tokenCount": 53,
+  "tokenCount": 54,
   "tokens": {
     "active": [
       "music"
@@ -113,6 +113,9 @@
       "weather"
     ],
     "有绑": [
+      "bmw_i3_cloud"
+    ],
+    "未授": [
       "bmw_i3_cloud"
     ],
     "未选择": [

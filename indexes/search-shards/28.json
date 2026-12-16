@@ -1,6 +1,6 @@
 {
   "shard": "28",
-  "tokenCount": 54,
+  "tokenCount": 55,
   "tokens": {
     "ghhccghk": [
       "yadea_car_control"
@@ -44,6 +44,9 @@
     ],
     "关机": [
       "yadea_car_control"
+    ],
+    "动启": [
+      "bmw_i3_cloud"
     ],
     "单位细分割线": [
       "xiaoai_course_schedule"

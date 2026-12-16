@@ -1,6 +1,6 @@
 {
   "shard": "0c",
-  "tokenCount": 77,
+  "tokenCount": 78,
   "tokens": {
     "90": [
       "bmw_i3_cloud"
@@ -66,6 +66,9 @@
       "schedule_reminder",
       "weather",
       "yadea_car_control"
+    ],
+    "动打": [
+      "bmw_i3_cloud"
     ],
     "包的": [
       "bmw_i3_cloud",

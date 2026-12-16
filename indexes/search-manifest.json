@@ -14,12 +14,12 @@
     {
       "shard": "00",
       "path": "indexes/search-shards/00.json",
-      "tokenCount": 68
+      "tokenCount": 69
     },
     {
       "shard": "01",
       "path": "indexes/search-shards/01.json",
-      "tokenCount": 54
+      "tokenCount": 55
     },
     {
       "shard": "02",
@@ -34,7 +34,7 @@
     {
       "shard": "04",
       "path": "indexes/search-shards/04.json",
-      "tokenCount": 67
+      "tokenCount": 68
     },
     {
       "shard": "05",
@@ -54,17 +54,17 @@
     {
       "shard": "08",
       "path": "indexes/search-shards/08.json",
-      "tokenCount": 55
+      "tokenCount": 57
     },
     {
       "shard": "09",
       "path": "indexes/search-shards/09.json",
-      "tokenCount": 69
+      "tokenCount": 71
     },
     {
       "shard": "0a",
       "path": "indexes/search-shards/0a.json",
-      "tokenCount": 64
+      "tokenCount": 65
     },
     {
       "shard": "0b",
@@ -74,12 +74,12 @@
     {
       "shard": "0c",
       "path": "indexes/search-shards/0c.json",
-      "tokenCount": 77
+      "tokenCount": 78
     },
     {
       "shard": "0d",
       "path": "indexes/search-shards/0d.json",
-      "tokenCount": 69
+      "tokenCount": 72
     },
     {
       "shard": "0e",
@@ -104,12 +104,12 @@
     {
       "shard": "12",
       "path": "indexes/search-shards/12.json",
-      "tokenCount": 60
+      "tokenCount": 61
     },
     {
       "shard": "13",
       "path": "indexes/search-shards/13.json",
-      "tokenCount": 64
+      "tokenCount": 65
     },
     {
       "shard": "14",
@@ -124,7 +124,7 @@
     {
       "shard": "16",
       "path": "indexes/search-shards/16.json",
-      "tokenCount": 59
+      "tokenCount": 60
     },
     {
       "shard": "17",
@@ -139,12 +139,12 @@
     {
       "shard": "19",
       "path": "indexes/search-shards/19.json",
-      "tokenCount": 68
+      "tokenCount": 70
     },
     {
       "shard": "1a",
       "path": "indexes/search-shards/1a.json",
-      "tokenCount": 74
+      "tokenCount": 75
     },
     {
       "shard": "1b",
@@ -174,12 +174,12 @@
     {
       "shard": "20",
       "path": "indexes/search-shards/20.json",
-      "tokenCount": 68
+      "tokenCount": 69
     },
     {
       "shard": "21",
       "path": "indexes/search-shards/21.json",
-      "tokenCount": 73
+      "tokenCount": 74
     },
     {
       "shard": "22",
@@ -194,12 +194,12 @@
     {
       "shard": "24",
       "path": "indexes/search-shards/24.json",
-      "tokenCount": 55
+      "tokenCount": 56
     },
     {
       "shard": "25",
       "path": "indexes/search-shards/25.json",
-      "tokenCount": 66
+      "tokenCount": 67
     },
     {
       "shard": "26",
@@ -214,12 +214,12 @@
     {
       "shard": "28",
       "path": "indexes/search-shards/28.json",
-      "tokenCount": 54
+      "tokenCount": 55
     },
     {
       "shard": "29",
       "path": "indexes/search-shards/29.json",
-      "tokenCount": 79
+      "tokenCount": 81
     },
     {
       "shard": "2a",
@@ -249,7 +249,7 @@
     {
       "shard": "2f",
       "path": "indexes/search-shards/2f.json",
-      "tokenCount": 53
+      "tokenCount": 54
     },
     {
       "shard": "30",
@@ -264,22 +264,22 @@
     {
       "shard": "32",
       "path": "indexes/search-shards/32.json",
-      "tokenCount": 48
+      "tokenCount": 50
     },
     {
       "shard": "33",
       "path": "indexes/search-shards/33.json",
-      "tokenCount": 71
+      "tokenCount": 70
     },
     {
       "shard": "34",
       "path": "indexes/search-shards/34.json",
-      "tokenCount": 64
+      "tokenCount": 65
     },
     {
       "shard": "35",
       "path": "indexes/search-shards/35.json",
-      "tokenCount": 62
+      "tokenCount": 63
     },
     {
       "shard": "36",
@@ -304,7 +304,7 @@
     {
       "shard": "3a",
       "path": "indexes/search-shards/3a.json",
-      "tokenCount": 71
+      "tokenCount": 73
     },
     {
       "shard": "3b",
@@ -324,12 +324,12 @@
     {
       "shard": "3e",
       "path": "indexes/search-shards/3e.json",
-      "tokenCount": 69
+      "tokenCount": 70
     },
     {
       "shard": "3f",
       "path": "indexes/search-shards/3f.json",
-      "tokenCount": 65
+      "tokenCount": 68
     }
   ]
 }

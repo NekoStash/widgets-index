@@ -1,6 +1,6 @@
 {
   "shard": "20",
-  "tokenCount": 68,
+  "tokenCount": 69,
   "tokens": {
     "folme": [
       "business",
@@ -25,6 +25,9 @@
     ],
     "下只": [
       "xiaoai_course_schedule"
+    ],
+    "不会自动拉起": [
+      "bmw_i3_cloud"
     ],
     "不小于该版本": [
       "uriroute_deviceinfo"

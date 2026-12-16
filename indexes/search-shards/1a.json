@@ -1,6 +1,6 @@
 {
   "shard": "1a",
-  "tokenCount": 74,
+  "tokenCount": 75,
   "tokens": {
     "current": [
       "music"
@@ -110,6 +110,9 @@
       "calendar-lite",
       "schedule_reminder",
       "xiaoai_course_schedule"
+    ],
+    "已绑定设备点更新授权只做同步": [
+      "bmw_i3_cloud"
     ],
     "并获": [
       "bmw_i3_cloud"

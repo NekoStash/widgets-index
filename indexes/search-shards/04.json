@@ -1,6 +1,6 @@
 {
   "shard": "04",
-  "tokenCount": 67,
+  "tokenCount": 68,
   "tokens": {
     "10": [
       "bmw_i3_cloud",
@@ -123,6 +123,9 @@
       "bmw_i3_cloud"
     ],
     "有效": [
+      "bmw_i3_cloud"
+    ],
+    "未绑": [
       "bmw_i3_cloud"
     ],
     "机锁": [

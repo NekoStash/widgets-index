@@ -1,6 +1,6 @@
 {
   "shard": "19",
-  "tokenCount": 68,
+  "tokenCount": 70,
   "tokens": {
     "26": [
       "xiaoai_course_schedule"
@@ -137,8 +137,14 @@
     "数里": [
       "bmw_i3_cloud"
     ],
+    "新和": [
+      "bmw_i3_cloud"
+    ],
     "无障": [
       "weather"
+    ],
+    "时只": [
+      "bmw_i3_cloud"
     ],
     "时自": [
       "weather"

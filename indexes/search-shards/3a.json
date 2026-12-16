@@ -1,6 +1,6 @@
 {
   "shard": "3a",
-  "tokenCount": 71,
+  "tokenCount": 73,
   "tokens": {
     "01": [
       "bmw_i3_cloud"
@@ -66,6 +66,9 @@
       "hyper-pick-up-code",
       "uriroute_deviceinfo",
       "yadea_car_control"
+    ],
+    "动拉": [
+      "bmw_i3_cloud"
     ],
     "动按": [
       "app_widget"
@@ -156,6 +159,9 @@
     ],
     "月天": [
       "calendar-lite"
+    ],
+    "未绑定": [
+      "bmw_i3_cloud"
     ],
     "法确": [
       "bmw_i3_cloud"

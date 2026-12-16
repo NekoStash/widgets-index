@@ -1,6 +1,6 @@
 {
   "shard": "29",
-  "tokenCount": 79,
+  "tokenCount": 81,
   "tokens": {
     "bmw_subsceen_card": [
       "bmw_i3_cloud"
@@ -100,6 +100,9 @@
     "块内": [
       "xiaoai_course_schedule"
     ],
+    "外": [
+      "bmw_i3_cloud"
+    ],
     "套包": [
       "bmw_i3_cloud"
     ],
@@ -135,6 +138,9 @@
     ],
     "态生": [
       "calendar-lite"
+    ],
+    "拉起": [
+      "bmw_i3_cloud"
     ],
     "提取版": [
       "dragon_scales_clock"

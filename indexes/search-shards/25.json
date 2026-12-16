@@ -1,6 +1,6 @@
 {
   "shard": "25",
-  "tokenCount": 66,
+  "tokenCount": 67,
   "tokens": {
     "22": [
       "xiaoai_course_schedule"
@@ -52,6 +52,7 @@
       "bmw_i3_cloud"
     ],
     "只做": [
+      "bmw_i3_cloud",
       "kingxv"
     ],
     "可改": [
@@ -110,6 +111,9 @@
       "bmw_i3_cloud"
     ],
     "显示为准": [
+      "bmw_i3_cloud"
+    ],
+    "本模块不会自动启动": [
       "bmw_i3_cloud"
     ],
     "机上": [

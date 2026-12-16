@@ -1,6 +1,6 @@
 {
   "shard": "0d",
-  "tokenCount": 69,
+  "tokenCount": 72,
   "tokens": {
     "00": [
       "bmw_i3_cloud"
@@ -75,6 +75,12 @@
     ],
     "可见": [
       "schedule_reminder"
+    ],
+    "在授": [
+      "bmw_i3_cloud"
+    ],
+    "备点": [
+      "bmw_i3_cloud"
     ],
     "备特": [
       "calendar-lite"
@@ -157,6 +163,9 @@
       "bmw_i3_cloud"
     ],
     "核对授权和车辆后": [
+      "bmw_i3_cloud"
+    ],
+    "没读到数据时": [
       "bmw_i3_cloud"
     ],
     "测试": [

@@ -1,6 +1,6 @@
 {
   "shard": "21",
-  "tokenCount": 73,
+  "tokenCount": 74,
   "tokens": {
     "car": [
       "yadea_car_control"
@@ -129,6 +129,9 @@
     ],
     "控命": [
       "yadea_car_control"
+    ],
+    "整点车况更新和日常按钮操作在授权过期时只提示授权已到期": [
+      "bmw_i3_cloud"
     ],
     "映射": [
       "business"

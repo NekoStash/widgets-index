@@ -1,6 +1,6 @@
 {
   "shard": "01",
-  "tokenCount": 54,
+  "tokenCount": 55,
   "tokens": {
     "app_widget": [
       "app_widget"
@@ -58,6 +58,9 @@
       "schedule_reminder",
       "uriroute_deviceinfo",
       "xiaoai_course_schedule"
+    ],
+    "块不": [
+      "bmw_i3_cloud"
     ],
     "块仍": [
       "xiaoai_course_schedule"

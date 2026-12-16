@@ -1,6 +1,6 @@
 {
   "shard": "16",
-  "tokenCount": 59,
+  "tokenCount": 60,
   "tokens": {
     "450": [
       "weather"
@@ -124,6 +124,9 @@
     "澎湃": [
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi"
+    ],
+    "点车": [
+      "bmw_i3_cloud"
     ],
     "的品": [
       "business"

@@ -1,6 +1,6 @@
 {
   "shard": "09",
-  "tokenCount": 69,
+  "tokenCount": 71,
   "tokens": {
     "31": [
       "calendar-lite"
@@ -34,6 +34,9 @@
       "xiaoai_course_schedule"
     ],
     "交开": [
+      "bmw_i3_cloud"
+    ],
+    "作在": [
       "bmw_i3_cloud"
     ],
     "作用": [
@@ -90,6 +93,9 @@
     ],
     "字以": [
       "xiaoai_course_schedule"
+    ],
+    "定设": [
+      "bmw_i3_cloud"
     ],
     "小米背屏能效标识主题": [
       "ecotag"

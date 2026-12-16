@@ -1,6 +1,6 @@
 {
   "shard": "33",
-  "tokenCount": 71,
+  "tokenCount": 70,
   "tokens": {
     "24": [
       "xiaoai_course_schedule"
@@ -192,9 +192,6 @@
     "获得": [
       "bmw_i3_cloud",
       "yuzhouhangxian"
-    ],
-    "装没": [
-      "bmw_i3_cloud"
     ],
     "解锁云指令与一键刷新授权": [
       "bmw_i3_cloud"

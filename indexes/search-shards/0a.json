@@ -1,6 +1,6 @@
 {
   "shard": "0a",
-  "tokenCount": 64,
+  "tokenCount": 65,
   "tokens": {
     "art": [
       "music"
@@ -65,6 +65,9 @@
       "business",
       "schedule_reminder"
     ],
+    "和日": [
+      "bmw_i3_cloud"
+    ],
     "堆叠法": [
       "calendar-lite"
     ],
@@ -76,6 +79,9 @@
     ],
     "对齐到了日历第一列": [
       "calendar-lite"
+    ],
+    "常按": [
+      "bmw_i3_cloud"
     ],
     "并完美复刻了系统级的": [
       "calendar-lite"
@@ -214,9 +220,6 @@
     ],
     "餐码": [
       "pickup"
-    ],
-    "首次安装没读到数据时": [
-      "bmw_i3_cloud"
     ]
   }
 }

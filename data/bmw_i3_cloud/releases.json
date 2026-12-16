@@ -7,20 +7,20 @@
       "name": "BMW_REAREye_Cloud_v1.5",
       "isDraft": false,
       "isPrerelease": false,
-      "createdAt": "2026-12-14T14:26:02Z",
+      "createdAt": "2026-12-15T16:04:36Z",
       "publishedAt": "2026-12-14T14:26:16Z",
       "url": "https://github.com/Micromai01/BMW_SubSceen_Card/releases/tag/v1.5",
       "body": "<p dir=\"auto\">BMW REAREye 背屏车控 v1.5</p>\n<p dir=\"auto\">本次更新：</p>\n<ul dir=\"auto\">\n<li>锁车：背屏点击后直接通过云端指令提交（door-lock），不再打开 My BMW。</li>\n<li>解锁：点击后在主屏弹出系统身份验证（指纹/锁屏密码），验证通过后才通过云端指令提交（door-unlock），不跳转 My BMW。</li>\n<li>刷新授权：首次安装没读到 My BMW 数据时，点「更多 → 更新授权」会自动唤起 My BMW 刷新令牌、同步授权、建立车辆绑定，并启动整点调度器和隐藏宿主，无需再做其他配置。</li>\n</ul>\n<p dir=\"auto\">已有安装可直接覆盖并保留原车辆绑定，不需要 setup_new，也不需要重新绑定。</p>",
       "assets": [
         {
-          "id": 880068929,
+          "id": 885931832,
           "name": "BMW_REAREye_Cloud_v1.5.zip",
           "label": "",
-          "size": 1327010,
+          "size": 1327279,
           "contentType": "application/zip",
-          "downloadCount": 3,
-          "createdAt": "2026-12-14T14:26:23Z",
-          "updatedAt": "2026-12-14T14:26:24Z",
+          "downloadCount": 1,
+          "createdAt": "2026-12-15T16:04:49Z",
+          "updatedAt": "2026-12-15T16:04:50Z",
           "downloadUrl": "https://github.com/Micromai01/BMW_SubSceen_Card/releases/download/v1.5/BMW_REAREye_Cloud_v1.5.zip"
         }
       ],

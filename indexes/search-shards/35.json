@@ -1,6 +1,6 @@
 {
   "shard": "35",
-  "tokenCount": 62,
+  "tokenCount": 63,
   "tokens": {
     "08": [
       "bmw_i3_cloud"
@@ -184,6 +184,9 @@
       "xiaoai_course_schedule"
     ],
     "间更": [
+      "bmw_i3_cloud"
+    ],
+    "除首次未授权设备点": [
       "bmw_i3_cloud"
     ],
     "隶属": [

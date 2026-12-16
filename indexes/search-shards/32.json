@@ -1,6 +1,6 @@
 {
   "shard": "32",
-  "tokenCount": 48,
+  "tokenCount": 50,
   "tokens": {
     "automatically": [
       "music"
@@ -99,6 +99,9 @@
     "标映": [
       "business"
     ],
+    "次未": [
+      "bmw_i3_cloud"
+    ],
     "气内": [
       "weather"
     ],
@@ -152,6 +155,9 @@
       "bmw_i3_cloud"
     ],
     "键刷": [
+      "bmw_i3_cloud"
+    ],
+    "首次安装": [
       "bmw_i3_cloud"
     ],
     "驱动的设备资讯模块": [

@@ -1,6 +1,6 @@
 {
   "shard": "34",
-  "tokenCount": 64,
+  "tokenCount": 65,
   "tokens": {
     "code": [
       "hyper-pick-up-code",
@@ -198,6 +198,9 @@
       "bmw_i3_cloud"
     ],
     "近检": [
+      "bmw_i3_cloud"
+    ],
+    "钮操": [
       "bmw_i3_cloud"
     ],
     "键词": [

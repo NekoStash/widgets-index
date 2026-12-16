@@ -1,6 +1,6 @@
 {
   "shard": "3e",
-  "tokenCount": 69,
+  "tokenCount": 70,
   "tokens": {
     "296px": [
       "xiaoai_course_schedule"
@@ -132,6 +132,9 @@
     "执行": [
       "bmw_i3_cloud",
       "calendar-lite"
+    ],
+    "按钮": [
+      "bmw_i3_cloud"
     ],
     "据系": [
       "weather"

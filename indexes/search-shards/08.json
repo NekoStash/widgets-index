@@ -1,6 +1,6 @@
 {
   "shard": "08",
-  "tokenCount": 55,
+  "tokenCount": 57,
   "tokens": {
     "07": [
       "bmw_i3_cloud"
@@ -101,6 +101,9 @@
     "数据键值对": [
       "yadea_car_control"
     ],
+    "日常": [
+      "bmw_i3_cloud"
+    ],
     "期时": [
       "bmw_i3_cloud"
     ],
@@ -110,6 +113,9 @@
     ],
     "本仓": [
       "xiaoai_course_schedule"
+    ],
+    "权只": [
+      "bmw_i3_cloud"
     ],
     "标签": [
       "calendar-lite",
