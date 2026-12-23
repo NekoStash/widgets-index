@@ -1,7 +1,10 @@
 {
   "shard": "02",
-  "tokenCount": 68,
+  "tokenCount": 76,
   "tokens": {
+    "102": [
+      "hyper_transit_island"
+    ],
     "lock": [
       "bmw_i3_cloud"
     ],
@@ -27,6 +30,12 @@
       "bmw_i3_cloud",
       "calendar-lite",
       "xiaoai_course_schedule"
+    ],
+    "供背": [
+      "hyper_transit_island"
+    ],
+    "公交地铁": [
+      "hyper_transit_island"
     ],
     "再确": [
       "bmw_i3_cloud"
@@ -60,7 +69,11 @@
       "back_screen_desktop"
     ],
     "可用": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
+    ],
+    "号线的南门": [
+      "hyper_transit_island"
     ],
     "否可": [
       "bmw_i3_cloud"
@@ -72,6 +85,7 @@
     ],
     "启用": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "四行": [
@@ -98,6 +112,9 @@
     "容垂": [
       "xiaoai_course_schedule"
     ],
+    "容层": [
+      "hyper_transit_island"
+    ],
     "宽实": [
       "xiaoai_course_schedule"
     ],
@@ -117,6 +134,9 @@
     ],
     "已解": [
       "yadea_car_control"
+    ],
+    "布的": [
+      "hyper_transit_island"
     ],
     "并应用到背屏卡片": [
       "bmw_i3_cloud"
@@ -169,6 +189,7 @@
       "bmw_i3_cloud"
     ],
     "用模": [
+      "hyper_transit_island",
       "uriroute_deviceinfo"
     ],
     "的入": [
@@ -200,11 +221,17 @@
     "等开源项目一起": [
       "weather"
     ],
+    "米": [
+      "hyper_transit_island"
+    ],
     "终极": [
       "calendar-lite"
     ],
     "能实": [
       "business"
+    ],
+    "蓝色进度点沿公交段前进": [
+      "hyper_transit_island"
     ],
     "解析必须走": [
       "xiaoai_course_schedule"

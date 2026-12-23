@@ -1,6 +1,6 @@
 {
   "shard": "19",
-  "tokenCount": 70,
+  "tokenCount": 75,
   "tokens": {
     "26": [
       "xiaoai_course_schedule"
@@ -9,11 +9,13 @@
       "music"
     ],
     "hyper": [
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi"
     ],
     "max": [
-      "ecotag"
+      "ecotag",
+      "guangshan_beiping"
     ],
     "os4": [
       "bmw_i3_cloud"
@@ -28,6 +30,9 @@
     "上课": [
       "xiaoai_course_schedule"
     ],
+    "不要解压": [
+      "hyper_transit_island"
+    ],
     "丰富": [
       "weather"
     ],
@@ -39,10 +44,14 @@
     ],
     "也不": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "hyper-pick-up-code-reareye-xiaomi"
     ],
     "了脚": [
       "bmw_i3_cloud"
+    ],
+    "于已": [
+      "hyper_transit_island"
     ],
     "令提": [
       "bmw_i3_cloud"
@@ -104,6 +113,7 @@
       "xiaoai_course_schedule"
     ],
     "字段": [
+      "hyper_transit_island",
       "xiaoai_course_schedule",
       "yadea_car_control"
     ],
@@ -184,6 +194,9 @@
     "的新": [
       "bmw_i3_cloud"
     ],
+    "示从": [
+      "hyper_transit_island"
+    ],
     "空与": [
       "weather"
     ],
@@ -191,6 +204,7 @@
       "weather"
     ],
     "约": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "级日": [
@@ -199,11 +213,15 @@
     "耗电": [
       "calendar-lite"
     ],
+    "背屏兼容版": [
+      "hyper_transit_island"
+    ],
     "能效标识": [
       "ecotag"
     ],
     "能看": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "至次": [
       "bmw_i3_cloud"
@@ -217,6 +235,9 @@
     "起引": [
       "calendar-lite",
       "schedule_reminder"
+    ],
+    "进站": [
+      "hyper_transit_island"
     ],
     "配系": [
       "weather"

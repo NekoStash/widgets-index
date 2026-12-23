@@ -1,0 +1,24 @@
+{
+  "id": "hyper_transit_island",
+  "name": "出行岛 · 公交地铁",
+  "sourceMetadataPath": "repos/hyper_transit_island/metadata.json",
+  "repository": {
+    "widgetName": "出行岛 · 公交地铁",
+    "owner": "wangjianghe-h",
+    "name": "hypertransit-backscreen",
+    "fullName": "wangjianghe-h/hypertransit-backscreen",
+    "url": "https://github.com/wangjianghe-h/hypertransit-backscreen",
+    "description": "出行岛 · 公交地铁，配合 HyperTransitIsland 和 REAREye 的小米背屏通知组件",
+    "homepage": null,
+    "defaultBranch": "main",
+    "language": null,
+    "topics": [],
+    "stargazersCount": 0,
+    "watchersCount": 0,
+    "forksCount": 0,
+    "openIssuesCount": 0,
+    "createdAt": "2026-12-22T05:25:10Z",
+    "updatedAt": "2026-12-22T05:25:13Z",
+    "pushedAt": "2026-12-23T05:40:19Z"
+  }
+}

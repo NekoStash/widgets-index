@@ -1,9 +1,15 @@
 {
   "shard": "3d",
-  "tokenCount": 73,
+  "tokenCount": 81,
   "tokens": {
+    "510569": [
+      "hyper_transit_island"
+    ],
     "bmw": [
       "bmw_i3_cloud"
+    ],
+    "code10": [
+      "hyper_transit_island"
     ],
     "contributing": [
       "music"
@@ -46,6 +52,9 @@
     "倾城": [
       "ecotag"
     ],
+    "公交": [
+      "hyper_transit_island"
+    ],
     "关闭": [
       "bmw_i3_cloud"
     ],
@@ -75,7 +84,8 @@
       "bmw_i3_cloud"
     ],
     "同的": [
-      "app_widget"
+      "app_widget",
+      "hyper_transit_island"
     ],
     "后台限制": [
       "bmw_i3_cloud"
@@ -104,6 +114,9 @@
     "字以内单行": [
       "xiaoai_course_schedule"
     ],
+    "字段时": [
+      "hyper_transit_island"
+    ],
     "完整适配视障用户的读屏需求": [
       "weather"
     ],
@@ -121,6 +134,8 @@
       "bmw_i3_cloud",
       "calendar-lite",
       "ecotag",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "恢复背屏整点查询": [
@@ -177,10 +192,14 @@
     ],
     "素材": [
       "calendar-lite",
+      "guangshan_beiping",
       "weather"
     ],
     "统要": [
       "business"
+    ],
+    "翻页": [
+      "guangshan_beiping"
     ],
     "背屏点击后直接通过云端指令提交": [
       "bmw_i3_cloud"
@@ -191,8 +210,12 @@
     "行构": [
       "bmw_i3_cloud"
     ],
+    "要解": [
+      "hyper_transit_island"
+    ],
     "覆盖": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "路由": [
       "bmw_i3_cloud",
@@ -208,8 +231,14 @@
     "辆或": [
       "bmw_i3_cloud"
     ],
+    "退到": [
+      "hyper_transit_island"
+    ],
     "配置冲突时应先核对官方车辆选择": [
       "bmw_i3_cloud"
+    ],
+    "里的": [
+      "guangshan_beiping"
     ],
     "钟壁": [
       "dragon_scales_clock"

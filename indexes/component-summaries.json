@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceRepo": "NekoStash/widgets-repo",
-  "componentCount": 21,
+  "componentCount": 23,
   "components": {
     "app_widget": {
       "id": "app_widget",
@@ -108,6 +108,30 @@
         "name": "唯梦倾城",
         "url": "https://github.com/wmqc97",
         "avatarUrl": "https://avatars.githubusercontent.com/u/72316873?v=4",
+        "type": "User"
+      }
+    },
+    "guangshan_beiping": {
+      "id": "guangshan_beiping",
+      "name": "光栅背屏·海风五景",
+      "description": "AI写的小米光栅背屏壁纸，用REAREye导入，目前无法更换图片，更换图片要用AI重新打包",
+      "author": {
+        "login": "fateplayer",
+        "name": "fanyun",
+        "url": "https://github.com/fateplayer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/17672821?v=4",
+        "type": "User"
+      }
+    },
+    "hyper_transit_island": {
+      "id": "hyper_transit_island",
+      "name": "出行岛 · 公交地铁",
+      "description": "出行岛 · 公交地铁，配合 HyperTransitIsland 和 REAREye 的小米背屏通知组件",
+      "author": {
+        "login": "wangjianghe-h",
+        "name": "YUN GU",
+        "url": "https://github.com/wangjianghe-h",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/173790911?v=4",
         "type": "User"
       }
     },

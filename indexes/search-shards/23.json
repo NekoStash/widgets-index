@@ -1,6 +1,6 @@
 {
   "shard": "23",
-  "tokenCount": 83,
+  "tokenCount": 93,
   "tokens": {
     "feeling": [
       "music"
@@ -9,6 +9,7 @@
       "bmw_i3_cloud",
       "business",
       "calendar-lite",
+      "hyper_transit_island",
       "music",
       "weather"
     ],
@@ -33,6 +34,9 @@
     "下主": [
       "business"
     ],
+    "不是此": [
+      "hyper_transit_island"
+    ],
     "中选": [
       "bmw_i3_cloud"
     ],
@@ -45,6 +49,7 @@
     "仓库": [
       "bmw_i3_cloud",
       "ecotag",
+      "hyper_transit_island",
       "weather",
       "xiaoai_course_schedule",
       "yadea_car_control"
@@ -76,6 +81,9 @@
     "原生": [
       "kingxv"
     ],
+    "及转": [
+      "hyper_transit_island"
+    ],
     "变化": [
       "bmw_i3_cloud"
     ],
@@ -96,6 +104,9 @@
     ],
     "图片选择和名称输入是不同设置": [
       "bmw_i3_cloud"
+    ],
+    "在车": [
+      "hyper_transit_island"
     ],
     "垂直": [
       "xiaoai_course_schedule"
@@ -161,6 +172,12 @@
     "显示汽车名称": [
       "bmw_i3_cloud"
     ],
+    "有旧版": [
+      "hyper_transit_island"
+    ],
+    "本仓库提供背屏组件": [
+      "hyper_transit_island"
+    ],
     "本机": [
       "bmw_i3_cloud"
     ],
@@ -200,6 +217,15 @@
     "知监": [
       "schedule_reminder"
     ],
+    "矩阵": [
+      "hyper_transit_island"
+    ],
+    "碧海": [
+      "guangshan_beiping"
+    ],
+    "米至": [
+      "hyper_transit_island"
+    ],
     "纯黑打底防烧屏": [
       "calendar-lite"
     ],
@@ -215,6 +241,9 @@
     ],
     "肯德基": [
       "business"
+    ],
+    "自行": [
+      "hyper_transit_island"
     ],
     "至右": [
       "calendar-lite"
@@ -251,6 +280,9 @@
     ],
     "转为": [
       "schedule_reminder"
+    ],
+    "通导": [
+      "hyper_transit_island"
     ],
     "锁屏组件": [
       "yadea_car_control"

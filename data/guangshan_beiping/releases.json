@@ -1,0 +1,61 @@
+{
+  "id": "guangshan_beiping",
+  "releases": [
+    {
+      "id": 445443207,
+      "tagName": "v1.1",
+      "name": "v1.1",
+      "isDraft": false,
+      "isPrerelease": false,
+      "createdAt": "2026-11-14T16:49:33Z",
+      "publishedAt": "2026-11-14T16:49:36Z",
+      "url": "https://github.com/fateplayer/guangshanbeipingbizhi/releases/tag/v1.1",
+      "body": "<p dir=\"auto\">光栅背屏·海风五景 v1.1（海边5图）</p>",
+      "assets": [
+        {
+          "id": 748128492,
+          "name": "Lenticular-Rear-5.mrc",
+          "label": "",
+          "size": 5905296,
+          "contentType": "application/octet-stream",
+          "downloadCount": 2,
+          "createdAt": "2026-11-14T16:49:37Z",
+          "updatedAt": "2026-11-14T16:49:39Z",
+          "downloadUrl": "https://github.com/fateplayer/guangshanbeipingbizhi/releases/download/v1.1/Lenticular-Rear-5.mrc"
+        }
+      ],
+      "widgetInfo": {
+        "type": "wallpaper",
+        "name": "光栅背屏·海风五景"
+      }
+    },
+    {
+      "id": 437443378,
+      "tagName": "v1.0",
+      "name": "v1.0",
+      "isDraft": false,
+      "isPrerelease": false,
+      "createdAt": "2026-11-07T08:34:32Z",
+      "publishedAt": "2026-11-07T08:34:34Z",
+      "url": "https://github.com/fateplayer/guangshanbeipingbizhi/releases/tag/v1.0",
+      "body": "<p dir=\"auto\">光栅背屏·霓虹四季 v1.0</p>",
+      "assets": [
+        {
+          "id": 720115540,
+          "name": "Lenticular-Rear-5.mrc",
+          "label": "",
+          "size": 5081072,
+          "contentType": "application/octet-stream",
+          "downloadCount": 2,
+          "createdAt": "2026-11-07T08:34:37Z",
+          "updatedAt": "2026-11-07T08:34:39Z",
+          "downloadUrl": "https://github.com/fateplayer/guangshanbeipingbizhi/releases/download/v1.0/Lenticular-Rear-5.mrc"
+        }
+      ],
+      "widgetInfo": {
+        "type": "wallpaper",
+        "name": "光栅背屏·霓虹四季"
+      }
+    }
+  ]
+}

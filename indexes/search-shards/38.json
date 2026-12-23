@@ -1,6 +1,6 @@
 {
   "shard": "38",
-  "tokenCount": 75,
+  "tokenCount": 84,
   "tokens": {
     "14": [
       "bmw_i3_cloud"
@@ -8,6 +8,9 @@
     "assets": [
       "business",
       "calendar-lite"
+    ],
+    "hypertransit": [
+      "hyper_transit_island"
     ],
     "pick": [
       "hyper-pick-up-code",
@@ -32,11 +35,15 @@
       "hyper-pick-up-code"
     ],
     "下面": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "不到": [
       "bmw_i3_cloud",
       "xiaoai_course_schedule"
+    ],
+    "与背屏": [
+      "hyper_transit_island"
     ],
     "专属背屏适配": [
       "weather"
@@ -60,10 +67,14 @@
     "件信": [
       "xiaoai_course_schedule"
     ],
+    "件校": [
+      "hyper_transit_island"
+    ],
     "件模": [
       "hyper-pick-up-code"
     ],
     "件管": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "优化性能或改进布局": [
@@ -72,11 +83,17 @@
     "会以": [
       "bmw_i3_cloud"
     ],
+    "会补": [
+      "hyper_transit_island"
+    ],
     "位到": [
       "business"
     ],
     "依靠": [
       "calendar-lite"
+    ],
+    "出行岛": [
+      "hyper_transit_island"
     ],
     "切后": [
       "xiaoai_course_schedule"
@@ -156,6 +173,9 @@
     "时信": [
       "yadea_car_control"
     ],
+    "景时": [
+      "hyper_transit_island"
+    ],
     "权会": [
       "bmw_i3_cloud"
     ],
@@ -197,6 +217,9 @@
       "schedule_reminder",
       "weather"
     ],
+    "航展": [
+      "hyper_transit_island"
+    ],
     "表长": [
       "bmw_i3_cloud"
     ],
@@ -209,6 +232,9 @@
     "该版": [
       "app_widget",
       "uriroute_deviceinfo"
+    ],
+    "请安装": [
+      "hyper_transit_island"
     ],
     "辆绑": [
       "bmw_i3_cloud"
@@ -224,6 +250,7 @@
     ],
     "通知": [
       "business",
+      "hyper_transit_island",
       "hyper-pick-up-code-reareye-xiaomi",
       "mishare",
       "schedule_reminder",
@@ -232,8 +259,12 @@
     "配到": [
       "business"
     ],
+    "配新": [
+      "hyper_transit_island"
+    ],
     "重新": [
       "bmw_i3_cloud",
+      "guangshan_beiping",
       "uriroute_deviceinfo",
       "xiaoai_course_schedule"
     ],

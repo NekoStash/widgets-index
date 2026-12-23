@@ -1,6 +1,6 @@
 {
   "shard": "05",
-  "tokenCount": 81,
+  "tokenCount": 95,
   "tokens": {
     "islandnotify": [
       "course_schedule"
@@ -24,13 +24,17 @@
       "xiaoai_course_schedule"
     ],
     "个人": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "个基": [
       "weather"
     ],
     "为个": [
       "bmw_i3_cloud"
+    ],
+    "为自": [
+      "hyper_transit_island"
     ],
     "主题引擎": [
       "calendar-lite"
@@ -54,6 +58,9 @@
     "会上": [
       "xiaoai_course_schedule"
     ],
+    "会把": [
+      "hyper_transit_island"
+    ],
     "修改功能后应运行构建重新生成配套包": [
       "bmw_i3_cloud"
     ],
@@ -66,8 +73,14 @@
     "初始化会检查或创建一个不显示界面的官方续航组件实例": [
       "bmw_i3_cloud"
     ],
+    "动提": [
+      "hyper_transit_island"
+    ],
     "动隐": [
       "weather"
+    ],
+    "只为": [
+      "hyper_transit_island"
     ],
     "可留": [
       "bmw_i3_cloud"
@@ -114,6 +127,12 @@
     "延后": [
       "bmw_i3_cloud"
     ],
+    "当前正式组件": [
+      "hyper_transit_island"
+    ],
+    "往高": [
+      "hyper_transit_island"
+    ],
     "待办等关键进度": [
       "business"
     ],
@@ -124,13 +143,17 @@
       "weather"
     ],
     "据时": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "探索": [
       "weather"
     ],
     "放约": [
       "xiaoai_course_schedule"
+    ],
+    "新组件": [
+      "hyper_transit_island"
     ],
     "新部": [
       "xiaoai_course_schedule"
@@ -150,8 +173,14 @@
     "本模块通过接管底层焦点通知": [
       "business"
     ],
+    "材版": [
+      "guangshan_beiping"
+    ],
     "滑移": [
       "calendar-lite"
+    ],
+    "滑翻": [
+      "guangshan_beiping"
     ],
     "演的": [
       "calendar-lite"
@@ -168,6 +197,9 @@
     ],
     "片管": [
       "bmw_i3_cloud"
+    ],
+    "版数": [
+      "hyper_transit_island"
     ],
     "率信": [
       "uriroute_deviceinfo"
@@ -209,7 +241,8 @@
       "hyper-pick-up-code"
     ],
     "维护": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "缓入": [
       "weather"
@@ -220,15 +253,24 @@
     "能力有限无法做到识别应用列表": [
       "kingxv"
     ],
+    "要下": [
+      "hyper_transit_island"
+    ],
     "要手": [
       "bmw_i3_cloud"
     ],
     "要立": [
       "bmw_i3_cloud"
     ],
+    "角色": [
+      "guangshan_beiping"
+    ],
     "超过": [
       "bmw_i3_cloud",
       "xiaoai_course_schedule"
+    ],
+    "路这": [
+      "hyper_transit_island"
     ],
     "车实": [
       "bmw_i3_cloud",
@@ -259,6 +301,9 @@
     ],
     "青色": [
       "xiaoai_course_schedule"
+    ],
+    "面换": [
+      "hyper_transit_island"
     ],
     "须保": [
       "xiaoai_course_schedule"

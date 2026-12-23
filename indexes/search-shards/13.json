@@ -1,6 +1,6 @@
 {
   "shard": "13",
-  "tokenCount": 65,
+  "tokenCount": 76,
   "tokens": {
     "2026": [
       "bmw_i3_cloud",
@@ -55,17 +55,27 @@
     "包级强制放行": [
       "xiaoai_course_schedule"
     ],
+    "卡片可显示两段路线": [
+      "hyper_transit_island"
+    ],
     "变量配置": [
       "ecotag"
     ],
     "可以承载不同的小部件": [
       "app_widget"
     ],
+    "合并": [
+      "hyper_transit_island"
+    ],
     "后隐": [
       "bmw_i3_cloud"
     ],
+    "和自": [
+      "hyper_transit_island"
+    ],
     "回退": [
-      "business"
+      "business",
+      "hyper_transit_island"
     ],
     "坐标均经过缩放换算": [
       "schedule_reminder"
@@ -91,14 +101,23 @@
     "屏使": [
       "uriroute_deviceinfo"
     ],
+    "屏宿": [
+      "hyper_transit_island"
+    ],
     "帧率": [
       "weather"
+    ],
+    "张图": [
+      "guangshan_beiping"
     ],
     "态响": [
       "calendar-lite"
     ],
     "或动": [
       "weather"
+    ],
+    "或在": [
+      "hyper_transit_island"
     ],
     "抠图": [
       "bmw_i3_cloud"
@@ -115,12 +134,14 @@
     "数据": [
       "bmw_i3_cloud",
       "business",
+      "hyper_transit_island",
       "schedule_reminder",
       "weather",
       "yadea_car_control"
     ],
     "更换": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "guangshan_beiping"
     ],
     "本及": [
       "bmw_i3_cloud"
@@ -153,10 +174,14 @@
       "bmw_i3_cloud"
     ],
     "的": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "的粒": [
       "weather"
+    ],
+    "知没": [
+      "hyper_transit_island"
     ],
     "确认当前车辆": [
       "bmw_i3_cloud"
@@ -174,6 +199,9 @@
       "mishare",
       "pickup",
       "schedule_reminder"
+    ],
+    "背屏显示从哪个口进站": [
+      "hyper_transit_island"
     ],
     "能助": [
       "xiaoai_course_schedule"
@@ -199,8 +227,17 @@
     "迎提": [
       "weather"
     ],
+    "运行模块内置演示检查显示": [
+      "hyper_transit_island"
+    ],
     "通桌": [
       "bmw_i3_cloud"
+    ],
+    "面两": [
+      "hyper_transit_island"
+    ],
+    "项目来源": [
+      "hyper_transit_island"
     ],
     "高度": [
       "schedule_reminder",

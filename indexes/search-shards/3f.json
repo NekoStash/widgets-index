@@ -1,6 +1,6 @@
 {
   "shard": "3f",
-  "tokenCount": 68,
+  "tokenCount": 81,
   "tokens": {
     "20": [
       "ecotag",
@@ -11,6 +11,9 @@
     ],
     "action": [
       "yadea_car_control"
+    ],
+    "beiping": [
+      "guangshan_beiping"
     ],
     "capabilities": [
       "music"
@@ -31,6 +34,9 @@
     "上方一条": [
       "xiaoai_course_schedule"
     ],
+    "上游": [
+      "hyper_transit_island"
+    ],
     "与更": [
       "bmw_i3_cloud"
     ],
@@ -45,8 +51,14 @@
       "pickup",
       "schedule_reminder"
     ],
+    "人版": [
+      "hyper_transit_island"
+    ],
     "仅接": [
       "hyper-pick-up-code-reareye-xiaomi"
+    ],
+    "仍能": [
+      "hyper_transit_island"
     ],
     "从头": [
       "weather"
@@ -125,6 +137,9 @@
     "已到": [
       "bmw_i3_cloud"
     ],
+    "已走": [
+      "hyper_transit_island"
+    ],
     "已重新绑定当前车辆": [
       "bmw_i3_cloud"
     ],
@@ -143,6 +158,9 @@
     ],
     "据气": [
       "weather"
+    ],
+    "方向": [
+      "hyper_transit_island"
     ],
     "时转": [
       "mishare",
@@ -163,6 +181,7 @@
     "没有": [
       "bmw_i3_cloud",
       "calendar-lite",
+      "hyper_transit_island",
       "mishare"
     ],
     "用已": [
@@ -171,14 +190,23 @@
     "白名": [
       "hyper-pick-up-code-reareye-xiaomi"
     ],
+    "的小米背屏通知组件": [
+      "hyper_transit_island"
+    ],
     "直接抓取": [
       "schedule_reminder"
+    ],
+    "看路": [
+      "hyper_transit_island"
     ],
     "示授": [
       "bmw_i3_cloud"
     ],
     "视障": [
       "weather"
+    ],
+    "离线": [
+      "hyper_transit_island"
     ],
     "粒子": [
       "weather"
@@ -187,6 +215,7 @@
       "bmw_i3_cloud",
       "calendar-lite",
       "ecotag",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi",
       "mishare",
@@ -195,6 +224,9 @@
       "weather",
       "xiaoai_course_schedule",
       "yadea_car_control"
+    ],
+    "置演": [
+      "hyper_transit_island"
     ],
     "致视": [
       "weather"
@@ -226,6 +258,9 @@
     "载不": [
       "app_widget"
     ],
+    "载配": [
+      "hyper_transit_island"
+    ],
     "通用": [
       "uriroute_deviceinfo"
     ],
@@ -233,8 +268,14 @@
       "bmw_i3_cloud",
       "xiaoai_course_schedule"
     ],
+    "附件": [
+      "hyper_transit_island"
+    ],
     "除首": [
       "bmw_i3_cloud"
+    ],
+    "需为": [
+      "hyper_transit_island"
     ],
     "验与": [
       "weather"

@@ -1,6 +1,6 @@
 {
   "shard": "2b",
-  "tokenCount": 72,
+  "tokenCount": 86,
   "tokens": {
     "alpha": [
       "xiaoai_course_schedule"
@@ -17,8 +17,14 @@
     "与小米": [
       "yuzhouhangxian"
     ],
+    "个人版构建说明": [
+      "hyper_transit_island"
+    ],
     "个整": [
       "bmw_i3_cloud"
+    ],
+    "为此": [
+      "hyper_transit_island"
     ],
     "之后无需再做其他设置": [
       "bmw_i3_cloud"
@@ -41,6 +47,9 @@
     "从官": [
       "dragon_scales_clock"
     ],
+    "件最": [
+      "hyper_transit_island"
+    ],
     "保留字段": [
       "xiaoai_course_schedule"
     ],
@@ -56,6 +65,9 @@
     "出两": [
       "xiaoai_course_schedule"
     ],
+    "到约": [
+      "hyper_transit_island"
+    ],
     "到车": [
       "bmw_i3_cloud",
       "yadea_car_control"
@@ -69,6 +81,12 @@
     "原控": [
       "bmw_i3_cloud"
     ],
+    "口进": [
+      "hyper_transit_island"
+    ],
+    "号线": [
+      "hyper_transit_island"
+    ],
     "合课": [
       "xiaoai_course_schedule"
     ],
@@ -78,7 +96,14 @@
     "和": [
       "bmw_i3_cloud",
       "business",
-      "calendar-lite"
+      "calendar-lite",
+      "hyper_transit_island"
+    ],
+    "和换": [
+      "hyper_transit_island"
+    ],
+    "备支": [
+      "hyper_transit_island"
     ],
     "大小": [
       "bmw_i3_cloud"
@@ -96,6 +121,9 @@
     ],
     "影引": [
       "weather"
+    ],
+    "想使用新版数据": [
+      "hyper_transit_island"
     ],
     "持充": [
       "ecotag"
@@ -148,6 +176,9 @@
     "烧屏": [
       "calendar-lite"
     ],
+    "片可": [
+      "hyper_transit_island"
+    ],
     "片是": [
       "bmw_i3_cloud"
     ],
@@ -171,8 +202,14 @@
       "calendar-lite",
       "schedule_reminder"
     ],
+    "示两": [
+      "hyper_transit_island"
+    ],
     "第二行": [
       "xiaoai_course_schedule"
+    ],
+    "米手": [
+      "hyper_transit_island"
     ],
     "级小": [
       "xiaoai_course_schedule"
@@ -187,6 +224,9 @@
       "calendar-lite",
       "schedule_reminder"
     ],
+    "背面": [
+      "hyper_transit_island"
+    ],
     "荷绿": [
       "xiaoai_course_schedule"
     ],
@@ -196,6 +236,9 @@
     ],
     "览图": [
       "ecotag"
+    ],
+    "请勿": [
+      "guangshan_beiping"
     ],
     "避免出现": [
       "xiaoai_course_schedule"
@@ -222,7 +265,8 @@
       "bmw_i3_cloud"
     ],
     "高亮": [
-      "calendar-lite"
+      "calendar-lite",
+      "hyper_transit_island"
     ],
     "鸣笛": [
       "bmw_i3_cloud"

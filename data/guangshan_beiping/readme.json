@@ -1,0 +1,12 @@
+{
+  "id": "guangshan_beiping",
+  "readme": {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "801e04f6bcfe69472e976f5cb827922316830d41",
+    "size": 862,
+    "htmlUrl": "https://github.com/fateplayer/guangshanbeipingbizhi/blob/main/README.md",
+    "downloadUrl": "https://raw.githubusercontent.com/fateplayer/guangshanbeipingbizhi/main/README.md",
+    "content": "<h1 dir=\"auto\">光栅背屏·海风五景（Lenticular Rear）</h1>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"./preview.png\"><img src=\"./preview.png\" alt=\"预览\" style=\"max-width: 100%;\"></a></p>\n<p dir=\"auto\">小米 17 Pro / 17 Pro Max 妙享背屏用的「光栅」壁纸：<strong>倾斜手机时在 5 张图之间平滑翻页</strong>（碧海·蓝发 / 粉发 / 黄昏狐耳 / 白发青 / 黑发黄昏），叠加竖向光栅条纹与轻微视差。</p>\n<h2 dir=\"auto\">特性</h2>\n<ul dir=\"auto\">\n<li>5 张图随倾斜（orientation.roll）平滑交叉翻页，不自动摆动</li>\n<li>息屏(AOD)仍显示图片（轻微压暗）</li>\n<li>适配背屏 976×596（对摄像头挖孔区域做 overscan 铺满）</li>\n<li>依赖 REAREye（LSPosed / Xposed），通过 REAREye 壁纸管理器导入</li>\n</ul>\n<h2 dir=\"auto\">安装</h2>\n<ol dir=\"auto\">\n<li>在 REAREye → 壁纸管理器 → 导入 MRC / ZIP 壁纸包</li>\n<li>选择 Release 里的 <code class=\"notranslate\">Lenticular-Rear-5.mrc</code>（或 <code class=\"notranslate\">.zip</code>）</li>\n<li>设为当前壁纸</li>\n</ol>\n<h2 dir=\"auto\">说明</h2>\n<ul dir=\"auto\">\n<li>仅供学习交流；角色素材版权归原作者，请勿商用。</li>\n</ul>"
+  }
+}

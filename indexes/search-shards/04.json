@@ -1,9 +1,10 @@
 {
   "shard": "04",
-  "tokenCount": 68,
+  "tokenCount": 72,
   "tokens": {
     "10": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "29": [
@@ -21,6 +22,9 @@
     ],
     "为禁": [
       "calendar-lite"
+    ],
+    "五景": [
+      "guangshan_beiping"
     ],
     "他内": [
       "uriroute_deviceinfo"
@@ -73,6 +77,9 @@
     "在主": [
       "bmw_i3_cloud"
     ],
+    "在离": [
+      "hyper_transit_island"
+    ],
     "塔斯": [
       "business"
     ],
@@ -91,6 +98,9 @@
     "开关": [
       "ecotag",
       "yadea_car_control"
+    ],
+    "德通": [
+      "hyper_transit_island"
     ],
     "或者": [
       "weather"
@@ -139,6 +149,9 @@
     ],
     "次开": [
       "business"
+    ],
+    "步行": [
+      "hyper_transit_island"
     ],
     "每秒": [
       "xiaoai_course_schedule"
@@ -200,6 +213,7 @@
       "uriroute_deviceinfo"
     ],
     "载组": [
+      "hyper_transit_island",
       "hyper-pick-up-code"
     ],
     "退至": [

@@ -1,9 +1,12 @@
 {
   "shard": "1f",
-  "tokenCount": 56,
+  "tokenCount": 65,
   "tokens": {
     "30s": [
       "uriroute_deviceinfo"
+    ],
+    "ai": [
+      "guangshan_beiping"
     ],
     "calendar": [
       "calendar-lite",
@@ -40,11 +43,17 @@
     "中国": [
       "bmw_i3_cloud"
     ],
+    "仍保": [
+      "hyper_transit_island"
+    ],
     "偏移": [
       "calendar-lite"
     ],
     "入该": [
       "bmw_i3_cloud"
+    ],
+    "公交地铁背屏": [
+      "hyper_transit_island"
     ],
     "兼顾": [
       "calendar-lite",
@@ -75,6 +84,9 @@
     ],
     "场动": [
       "weather"
+    ],
+    "定版": [
+      "hyper_transit_island"
     ],
     "实的": [
       "weather"
@@ -144,6 +156,9 @@
     "版权归小米所有": [
       "dragon_scales_clock"
     ],
+    "础通": [
+      "hyper_transit_island"
+    ],
     "算当": [
       "calendar-lite"
     ],
@@ -160,8 +175,14 @@
       "weather",
       "xiaoai_course_schedule"
     ],
+    "线测": [
+      "hyper_transit_island"
+    ],
     "统身": [
       "bmw_i3_cloud"
+    ],
+    "认其": [
+      "hyper_transit_island"
     ],
     "试页": [
       "bmw_i3_cloud"
@@ -180,6 +201,12 @@
     ],
     "进行深度逻辑优化": [
       "business"
+    ],
+    "非法字段矩阵在离线测试中覆盖": [
+      "hyper_transit_island"
+    ],
+    "风五": [
+      "guangshan_beiping"
     ],
     "高级自定义": [
       "calendar-lite"

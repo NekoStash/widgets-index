@@ -1,6 +1,6 @@
 {
   "shard": "16",
-  "tokenCount": 60,
+  "tokenCount": 64,
   "tokens": {
     "450": [
       "weather"
@@ -14,10 +14,16 @@
     "king": [
       "business"
     ],
+    "overscan": [
+      "guangshan_beiping"
+    ],
     "uriroute": [
       "bmw_i3_cloud",
       "uriroute_deviceinfo",
       "yadea_car_control"
+    ],
+    "中心客运站": [
+      "hyper_transit_island"
     ],
     "中选择自己的图片": [
       "bmw_i3_cloud"
@@ -58,6 +64,9 @@
     "启背": [
       "hyper-pick-up-code",
       "xiaoai_course_schedule"
+    ],
+    "商店投稿": [
+      "hyper_transit_island"
     ],
     "在对应的本地或云端组件脚本项目中运行": [
       "bmw_i3_cloud"
@@ -110,7 +119,8 @@
       "bmw_i3_cloud"
     ],
     "是同": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "有隶": [
       "bmw_i3_cloud"
@@ -127,6 +137,9 @@
     ],
     "点车": [
       "bmw_i3_cloud"
+    ],
+    "留历": [
+      "hyper_transit_island"
     ],
     "的品": [
       "business"

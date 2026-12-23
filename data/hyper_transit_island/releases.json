@@ -1,0 +1,91 @@
+{
+  "id": "hyper_transit_island",
+  "releases": [
+    {
+      "id": 494064879,
+      "tagName": "v4.3.1",
+      "name": "出行岛 · 公交地铁 v4.3.1（V4.3 C+B 兼容版）",
+      "isDraft": false,
+      "isPrerelease": false,
+      "createdAt": "2026-12-23T05:21:25Z",
+      "publishedAt": "2026-12-23T05:33:30Z",
+      "url": "https://github.com/wangjianghe-h/hypertransit-backscreen/releases/tag/v4.3.1",
+      "body": "<h1 dir=\"auto\">出行岛 · 公交地铁背屏 v4.3.1</h1>\n<p dir=\"auto\">翻到手机背面，就能看到高德公交、地铁导航的下一步：当前线路走到哪一段、在哪里换乘、去哪个站口，还要步行多远。下面是真机运行模块内置演示时的背屏截图，不是模拟图或实际通勤路测。</p>\n<p dir=\"auto\"><strong><a href=\"https://github.com/wangjianghe-h/hypertransit-backscreen/releases/download/v4.3.1/hyper_transit_island.zip\">下载背屏组件 ZIP</a></strong> · <a href=\"https://github.com/wangjianghe-h/HyperTransitIsland/releases/tag/personal-rear-display-0.1.5-code10\">配套模块 0.1.5 code10</a> · <a href=\"https://github.com/wangjianghe-h/hypertransit-backscreen/blob/364cc78a9855daf7380d6f5cd66a372ea9aa3d19/README.md\">完整介绍和安装说明</a></p>\n<h3 dir=\"auto\">亮屏：即将从 102 路换乘 2 号线</h3>\n<p dir=\"auto\">公交段已到约 85%，卡片同时给出中心客运站、步行 65 米和南门 C2 口。</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://raw.githubusercontent.com/wangjianghe-h/hypertransit-backscreen/364cc78a9855daf7380d6f5cd66a372ea9aa3d19/docs/screenshots/v4.3.1/bright-transfer.png\"><img src=\"https://raw.githubusercontent.com/wangjianghe-h/hypertransit-backscreen/364cc78a9855daf7380d6f5cd66a372ea9aa3d19/docs/screenshots/v4.3.1/bright-transfer.png\" alt=\"真机亮屏：102 路即将换乘 2 号线，提示中心客运站与南门 C2 口。\" style=\"max-width: 100%;\"></a></p>\n<h3 dir=\"auto\">自然息屏：站外换乘</h3>\n<p dir=\"auto\">进度点到达换乘处，下一段 2 号线高亮；下方保留方向、站口和步行信息。</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://raw.githubusercontent.com/wangjianghe-h/hypertransit-backscreen/364cc78a9855daf7380d6f5cd66a372ea9aa3d19/docs/screenshots/v4.3.1/aod-interchange.png\"><img src=\"https://raw.githubusercontent.com/wangjianghe-h/hypertransit-backscreen/364cc78a9855daf7380d6f5cd66a372ea9aa3d19/docs/screenshots/v4.3.1/aod-interchange.png\" alt=\"真机自然息屏：2 号线高亮，南门 C2 口，站外步行 65 米，约 2 分钟。\" style=\"max-width: 100%;\"></a></p>\n<h3 dir=\"auto\">安装与兼容性</h3>\n<ol dir=\"auto\">\n<li>使用支持背屏的小米 HyperOS 手机、高德地图和 <a href=\"https://github.com/killerprojecte/REAREye\">REAREye</a>（组件最低版本号 409，实测原版 r409）。</li>\n<li>使用新版展示数据时，安装<a href=\"https://github.com/wangjianghe-h/HyperTransitIsland/releases/tag/personal-rear-display-0.1.5-code10\">配套 code10 模块</a>，并按 <a href=\"https://github.com/Amadeusssssss/HyperTransitIsland#readme\">HyperTransitIsland 原项目</a>说明启用；无需修改 REAREye。旧模块可继续使用原 <code class=\"notranslate\">htiRear</code> 字段，缺少扩展数据时回退基础通知。</li>\n<li>在 REAREye 组件管理器中导入本页唯一附件 <strong><code class=\"notranslate\">hyper_transit_island.zip</code></strong>。不要解压，也不要选 GitHub 的 <code class=\"notranslate\">Source code (zip)</code>。本 Release 只含组件，不含 APK。</li>\n</ol>\n<h3 dir=\"auto\">验证与版本</h3>\n<p dir=\"auto\">在原版 r409 + code10 上，亮屏、自然息屏均验证了 25%、85% 和站外换乘；切换至无双段路线的场景后旧轨道会清除。旧模块配新组件的回退也已真机验证。完整缺失/异常字段矩阵为离线测试。</p>\n<p dir=\"auto\"><a href=\"https://github.com/wangjianghe-h/hypertransit-backscreen/tree/e8a3927e8f2fcc79f6790ea4fbfafb5767daf3be\">这个版本的组件源码</a> · <a href=\"https://github.com/wangjianghe-h/hypertransit-backscreen/releases/tag/v3.0.0\">保留的 V3 原包</a> · <a href=\"https://github.com/NekoStash/submission/issues/48\" data-hovercard-type=\"issue\" data-hovercard-url=\"/NekoStash/submission/issues/48/hovercard\">NekoStash 投稿 #48（待审核）</a>。个人模块的后屏兼容层与<a href=\"https://github.com/Amadeusssssss/HyperTransitIsland/pull/1\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/Amadeusssssss/HyperTransitIsland/pull/1/hovercard\">尚未合并的上游 PR</a>是两件事。</p>\n<p dir=\"auto\"><code class=\"notranslate\">hyper_transit_island.zip</code>：510569 字节，SHA-256 <code class=\"notranslate\">e4cbdd88c05516ba78e5218f48f286c10a8db7492e9160bcddf2fe4c86c32ffa</code>。</p>",
+      "assets": [
+        {
+          "id": 926011927,
+          "name": "hyper_transit_island.zip",
+          "label": "",
+          "size": 510569,
+          "contentType": "application/zip",
+          "downloadCount": 3,
+          "createdAt": "2026-12-23T05:33:27Z",
+          "updatedAt": "2026-12-23T05:33:28Z",
+          "downloadUrl": "https://github.com/wangjianghe-h/hypertransit-backscreen/releases/download/v4.3.1/hyper_transit_island.zip"
+        }
+      ],
+      "widgetInfo": {
+        "type": "notification",
+        "minVersion": 409,
+        "name": "出行岛 · 公交地铁",
+        "business_setup": {
+          "id": "hyper_transit_island",
+          "renameable": false
+        },
+        "scene_setup": {
+          "pkg": "com.autonavi.minimap",
+          "scene": "template_v2"
+        },
+        "requirements": {
+          "packages": [
+            "com.autonavi.minimap",
+            "io.github.amadeusssssss.hypertransit"
+          ]
+        }
+      }
+    },
+    {
+      "id": 492370781,
+      "tagName": "v3.0.0",
+      "name": "出行岛 · 公交地铁 V3",
+      "isDraft": false,
+      "isPrerelease": false,
+      "createdAt": "2026-12-22T06:46:04Z",
+      "publishedAt": "2026-12-22T06:46:18Z",
+      "url": "https://github.com/wangjianghe-h/hypertransit-backscreen/releases/tag/v3.0.0",
+      "body": "<p dir=\"auto\">亮屏和息屏适配；支持候车、乘车与换乘。需要高德地图、HyperTransitIsland 及 REAREye（minVersion 409）。V3 的 12 个场景已通过真机内置演示检查，非实际通勤全程测试。</p>",
+      "assets": [
+        {
+          "id": 920045991,
+          "name": "hyper_transit_island.zip",
+          "label": "",
+          "size": 505590,
+          "contentType": "application/zip",
+          "downloadCount": 2,
+          "createdAt": "2026-12-22T06:46:15Z",
+          "updatedAt": "2026-12-22T06:46:16Z",
+          "downloadUrl": "https://github.com/wangjianghe-h/hypertransit-backscreen/releases/download/v3.0.0/hyper_transit_island.zip"
+        }
+      ],
+      "widgetInfo": {
+        "type": "notification",
+        "minVersion": 409,
+        "name": "出行岛 · 公交地铁",
+        "business_setup": {
+          "id": "hyper_transit_island",
+          "renameable": false
+        },
+        "scene_setup": {
+          "pkg": "com.autonavi.minimap",
+          "scene": "template_v2"
+        },
+        "requirements": {
+          "packages": [
+            "com.autonavi.minimap",
+            "io.github.amadeusssssss.hypertransit"
+          ]
+        }
+      }
+    }
+  ]
+}

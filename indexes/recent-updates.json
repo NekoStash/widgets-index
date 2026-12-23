@@ -4,6 +4,23 @@
   "limit": 20,
   "items": [
     {
+      "id": "hyper_transit_island",
+      "name": "出行岛 · 公交地铁",
+      "description": "出行岛 · 公交地铁，配合 HyperTransitIsland 和 REAREye 的小米背屏通知组件",
+      "author": {
+        "login": "wangjianghe-h",
+        "name": "YUN GU",
+        "url": "https://github.com/wangjianghe-h",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/173790911?v=4",
+        "type": "User"
+      },
+      "updatedAt": "2026-12-23T05:40:19.000Z",
+      "repository": {
+        "fullName": "wangjianghe-h/hypertransit-backscreen",
+        "url": "https://github.com/wangjianghe-h/hypertransit-backscreen"
+      }
+    },
+    {
       "id": "bmw_i3_cloud",
       "name": "BMW 车型自定义车控",
       "description": "基于UriRoute修改获取My BMW车辆信息并在小米背屏展示的组件",
@@ -35,6 +52,23 @@
       "repository": {
         "fullName": "SiberiaApp/Xiaomi-RearScreen-Music",
         "url": "https://github.com/SiberiaApp/Xiaomi-RearScreen-Music"
+      }
+    },
+    {
+      "id": "guangshan_beiping",
+      "name": "光栅背屏·海风五景",
+      "description": "AI写的小米光栅背屏壁纸，用REAREye导入，目前无法更换图片，更换图片要用AI重新打包",
+      "author": {
+        "login": "fateplayer",
+        "name": "fanyun",
+        "url": "https://github.com/fateplayer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/17672821?v=4",
+        "type": "User"
+      },
+      "updatedAt": "2026-11-14T16:49:36.000Z",
+      "repository": {
+        "fullName": "fateplayer/guangshanbeipingbizhi",
+        "url": "https://github.com/fateplayer/guangshanbeipingbizhi"
       }
     },
     {
@@ -307,40 +341,6 @@
       "repository": {
         "fullName": "SiberiaApp/Hyper-Pick-up-Code-REAREye",
         "url": "https://github.com/SiberiaApp/Hyper-Pick-up-Code-REAREye"
-      }
-    },
-    {
-      "id": "course_schedule",
-      "name": "背屏课程表Pro",
-      "description": "在小米17 Pro系列背屏上显示课程表",
-      "author": {
-        "login": "SiberiaApp",
-        "name": "九磅九万便士",
-        "url": "https://github.com/SiberiaApp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/64341099?v=4",
-        "type": "User"
-      },
-      "updatedAt": "2026-04-24T13:50:17.000Z",
-      "repository": {
-        "fullName": "SiberiaApp/Xiaomi-RearScreen-Xiaoai_Course_Schedule",
-        "url": "https://github.com/SiberiaApp/Xiaomi-RearScreen-Xiaoai_Course_Schedule"
-      }
-    },
-    {
-      "id": "schedule_reminder",
-      "name": "日历日程",
-      "description": "适用于小米背屏的日程提醒小组件",
-      "author": {
-        "login": "juzipaome",
-        "name": "JUZI",
-        "url": "https://github.com/juzipaome",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/100737137?v=4",
-        "type": "User"
-      },
-      "updatedAt": "2026-04-15T13:35:38.000Z",
-      "repository": {
-        "fullName": "juzipaome/Xiaomi-RearScreen-Schedule",
-        "url": "https://github.com/juzipaome/Xiaomi-RearScreen-Schedule"
       }
     }
   ]

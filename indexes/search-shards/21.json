@@ -1,9 +1,12 @@
 {
   "shard": "21",
-  "tokenCount": 74,
+  "tokenCount": 80,
   "tokens": {
     "car": [
       "yadea_car_control"
+    ],
+    "orientation": [
+      "guangshan_beiping"
     ],
     "v2": [
       "ecotag",
@@ -15,10 +18,14 @@
     "xiaomi-rearscreen-mishare": [
       "mishare"
     ],
+    "下面两张均为": [
+      "hyper_transit_island"
+    ],
     "不代": [
       "bmw_i3_cloud"
     ],
     "中心": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "主题显示名": [
@@ -26,6 +33,9 @@
     ],
     "云指": [
       "bmw_i3_cloud"
+    ],
+    "从哪": [
+      "hyper_transit_island"
     ],
     "任务": [
       "bmw_i3_cloud"
@@ -44,6 +54,9 @@
     ],
     "前代": [
       "business"
+    ],
+    "前正": [
+      "hyper_transit_island"
     ],
     "动转": [
       "schedule_reminder"
@@ -73,6 +86,9 @@
       "course_schedule",
       "xiaoai_course_schedule",
       "yuzhouhangxian"
+    ],
+    "壁纸管理器": [
+      "guangshan_beiping"
     ],
     "完成": [
       "bmw_i3_cloud",
@@ -133,6 +149,9 @@
     "整点车况更新和日常按钮操作在授权过期时只提示授权已到期": [
       "bmw_i3_cloud"
     ],
+    "方式": [
+      "hyper_transit_island"
+    ],
     "映射": [
       "business"
     ],
@@ -162,6 +181,7 @@
     "模块": [
       "bmw_i3_cloud",
       "business",
+      "hyper_transit_island",
       "mishare",
       "pickup",
       "schedule_reminder",

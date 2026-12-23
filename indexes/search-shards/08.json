@@ -1,6 +1,6 @@
 {
   "shard": "08",
-  "tokenCount": 57,
+  "tokenCount": 63,
   "tokens": {
     "07": [
       "bmw_i3_cloud"
@@ -10,6 +10,9 @@
     ],
     "talkback": [
       "weather"
+    ],
+    "不会自行生成路线或站数": [
+      "hyper_transit_island"
     ],
     "不需": [
       "xiaoai_course_schedule"
@@ -94,6 +97,9 @@
     "底部": [
       "xiaoai_course_schedule"
     ],
+    "往高铁南站": [
+      "hyper_transit_island"
+    ],
     "手动安装": [
       "hyper-pick-up-code",
       "yadea_car_control"
@@ -104,6 +110,9 @@
     "日常": [
       "bmw_i3_cloud"
     ],
+    "是历": [
+      "hyper_transit_island"
+    ],
     "期时": [
       "bmw_i3_cloud"
     ],
@@ -112,6 +121,7 @@
       "yuzhouhangxian"
     ],
     "本仓": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "权只": [
@@ -133,6 +143,7 @@
       "weather"
     ],
     "滑交": [
+      "guangshan_beiping",
       "schedule_reminder"
     ],
     "爱的": [
@@ -148,6 +159,12 @@
     "留行": [
       "xiaoai_course_schedule"
     ],
+    "的下": [
+      "hyper_transit_island"
+    ],
+    "真机上运行内置演示时的背屏截图": [
+      "hyper_transit_island"
+    ],
     "示电": [
       "uriroute_deviceinfo"
     ],
@@ -156,6 +173,9 @@
     ],
     "纯代码日历小部件": [
       "calendar-lite"
+    ],
+    "线或": [
+      "hyper_transit_island"
     ],
     "统时": [
       "calendar-lite",

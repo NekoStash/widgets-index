@@ -1,6 +1,6 @@
 {
   "shard": "1a",
-  "tokenCount": 75,
+  "tokenCount": 84,
   "tokens": {
     "current": [
       "music"
@@ -18,6 +18,7 @@
       "bmw_i3_cloud"
     ],
     "一条": [
+      "hyper_transit_island",
       "xiaoai_course_schedule",
       "yadea_car_control"
     ],
@@ -30,7 +31,14 @@
     "与路": [
       "xiaoai_course_schedule"
     ],
+    "中覆": [
+      "hyper_transit_island"
+    ],
+    "为当": [
+      "guangshan_beiping"
+    ],
     "之间": [
+      "guangshan_beiping",
       "xiaoai_course_schedule"
     ],
     "了过": [
@@ -38,16 +46,26 @@
     ],
     "亮屏": [
       "business",
-      "calendar-lite"
+      "calendar-lite",
+      "hyper_transit_island"
     ],
     "令不": [
       "bmw_i3_cloud"
+    ],
+    "以及切到无双段路线的场景时旧轨道会清除": [
+      "hyper_transit_island"
+    ],
+    "供的": [
+      "hyper_transit_island"
     ],
     "全天": [
       "weather"
     ],
     "内置基于": [
       "business"
+    ],
+    "准备": [
+      "hyper_transit_island"
     ],
     "列表": [
       "kingxv"
@@ -63,6 +81,9 @@
     ],
     "前车": [
       "bmw_i3_cloud"
+    ],
+    "南门": [
+      "hyper_transit_island"
     ],
     "参与贡献": [
       "weather"
@@ -147,6 +168,9 @@
     "有多": [
       "bmw_i3_cloud"
     ],
+    "有通": [
+      "hyper_transit_island"
+    ],
     "权同": [
       "bmw_i3_cloud"
     ],
@@ -183,7 +207,11 @@
     "生成": [
       "bmw_i3_cloud",
       "calendar-lite",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
+    ],
+    "用扩": [
+      "hyper_transit_island"
     ],
     "画幅识别逻辑": [
       "schedule_reminder"
@@ -244,6 +272,9 @@
     ],
     "雨天": [
       "weather"
+    ],
+    "高德地图": [
+      "hyper_transit_island"
     ]
   }
 }

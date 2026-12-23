@@ -1,7 +1,13 @@
 {
   "shard": "20",
-  "tokenCount": 69,
+  "tokenCount": 77,
   "tokens": {
+    "25": [
+      "hyper_transit_island"
+    ],
+    "c2": [
+      "hyper_transit_island"
+    ],
     "folme": [
       "business",
       "calendar-lite",
@@ -10,6 +16,7 @@
     ],
     "id": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "mishare",
       "pickup",
       "schedule_reminder",
@@ -32,8 +39,17 @@
     "不小于该版本": [
       "uriroute_deviceinfo"
     ],
+    "不是同一画面换色": [
+      "hyper_transit_island"
+    ],
+    "仅供学习交流": [
+      "guangshan_beiping"
+    ],
     "仅靠": [
       "xiaoai_course_schedule"
+    ],
+    "以": [
+      "hyper_transit_island"
     ],
     "传统": [
       "calendar-lite",
@@ -46,6 +62,7 @@
       "bmw_i3_cloud"
     ],
     "到小": [
+      "hyper_transit_island",
       "mishare",
       "pickup"
     ],
@@ -62,6 +79,7 @@
       "xiaoai_course_schedule"
     ],
     "可显": [
+      "hyper_transit_island",
       "uriroute_deviceinfo"
     ],
     "号或": [
@@ -71,6 +89,7 @@
       "yadea_car_control"
     ],
     "块并": [
+      "hyper_transit_island",
       "mishare",
       "pickup",
       "schedule_reminder"
@@ -87,6 +106,7 @@
     "对应": [
       "bmw_i3_cloud",
       "business",
+      "hyper_transit_island",
       "weather"
     ],
     "对比": [
@@ -104,6 +124,9 @@
     "并利": [
       "schedule_reminder"
     ],
+    "度点": [
+      "hyper_transit_island"
+    ],
     "建重": [
       "bmw_i3_cloud"
     ],
@@ -115,6 +138,9 @@
     ],
     "感与": [
       "schedule_reminder"
+    ],
+    "成路": [
+      "hyper_transit_island"
     ],
     "手只": [
       "xiaoai_course_schedule"
@@ -135,7 +161,8 @@
       "xiaoai_course_schedule"
     ],
     "权归": [
-      "dragon_scales_clock"
+      "dragon_scales_clock",
+      "guangshan_beiping"
     ],
     "权限无法显示电压电流相关内容": [
       "uriroute_deviceinfo"
@@ -143,6 +170,9 @@
     "标识": [
       "bmw_i3_cloud",
       "ecotag"
+    ],
+    "校验": [
+      "hyper_transit_island"
     ],
     "次同": [
       "bmw_i3_cloud"

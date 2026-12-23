@@ -1,6 +1,6 @@
 {
   "shard": "15",
-  "tokenCount": 63,
+  "tokenCount": 70,
   "tokens": {
     "35": [
       "xiaoai_course_schedule"
@@ -34,6 +34,7 @@
     ],
     "下载": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "mishare",
       "pickup",
@@ -43,8 +44,14 @@
     "不可": [
       "xiaoai_course_schedule"
     ],
+    "不是": [
+      "hyper_transit_island"
+    ],
     "与车": [
       "bmw_i3_cloud"
+    ],
+    "乘提": [
+      "hyper_transit_island"
     ],
     "亮屏瞬间秒切": [
       "calendar-lite"
@@ -76,6 +83,9 @@
     "型都": [
       "bmw_i3_cloud"
     ],
+    "套模": [
+      "hyper_transit_island"
+    ],
     "安卓": [
       "app_widget"
     ],
@@ -102,6 +112,9 @@
     ],
     "引擎丝滑恢复": [
       "weather"
+    ],
+    "微视": [
+      "guangshan_beiping"
     ],
     "打底": [
       "calendar-lite"
@@ -147,8 +160,14 @@
     "画播": [
       "weather"
     ],
+    "的交": [
+      "hyper_transit_island"
+    ],
     "的群": [
       "disordered-clock"
+    ],
+    "知字": [
+      "hyper_transit_island"
     ],
     "碍支": [
       "weather"
@@ -158,6 +177,9 @@
     ],
     "称变": [
       "bmw_i3_cloud"
+    ],
+    "站口": [
+      "hyper_transit_island"
     ],
     "绕过": [
       "hyper-pick-up-code-reareye-xiaomi"

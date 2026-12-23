@@ -1,6 +1,6 @@
 {
   "shard": "2a",
-  "tokenCount": 71,
+  "tokenCount": 84,
   "tokens": {
     "12": [
       "bmw_i3_cloud",
@@ -49,11 +49,17 @@
     "主题版": [
       "ecotag"
     ],
+    "些演": [
+      "hyper_transit_island"
+    ],
     "仅修": [
       "uriroute_deviceinfo"
     ],
     "仓库名": [
       "ecotag"
+    ],
+    "以及转乘": [
+      "hyper_transit_island"
     ],
     "份历": [
       "bmw_i3_cloud"
@@ -61,18 +67,25 @@
     "体验": [
       "weather"
     ],
+    "兼容版": [
+      "hyper_transit_island"
+    ],
     "兼顾极致视觉体验与设备续航": [
       "weather"
     ],
     "内置": [
       "business",
       "calendar-lite",
+      "hyper_transit_island",
       "kingxv",
       "schedule_reminder",
       "weather"
     ],
     "刷新令牌": [
       "bmw_i3_cloud"
+    ],
+    "发青": [
+      "guangshan_beiping"
     ],
     "取标": [
       "business"
@@ -82,10 +95,17 @@
     ],
     "商店": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "hyper-pick-up-code"
+    ],
+    "图随": [
+      "guangshan_beiping"
     ],
     "在对": [
       "bmw_i3_cloud"
+    ],
+    "地铁": [
+      "hyper_transit_island"
     ],
     "复制": [
       "bmw_i3_cloud",
@@ -109,6 +129,12 @@
     "息屏状态": [
       "business"
     ],
+    "或以上": [
+      "hyper_transit_island"
+    ],
+    "或在高德地图开始公共交通导航": [
+      "hyper_transit_island"
+    ],
     "择自": [
       "bmw_i3_cloud"
     ],
@@ -117,6 +143,18 @@
     ],
     "新品": [
       "business"
+    ],
+    "无需为此修改": [
+      "hyper_transit_island"
+    ],
+    "旧轨": [
+      "hyper_transit_island"
+    ],
+    "时旧": [
+      "hyper_transit_island"
+    ],
+    "昏狐": [
+      "guangshan_beiping"
     ],
     "显式": [
       "bmw_i3_cloud"
@@ -150,6 +188,9 @@
     "留空": [
       "bmw_i3_cloud",
       "xiaoai_course_schedule"
+    ],
+    "目前尚未合并": [
+      "hyper_transit_island"
     ],
     "省电规范": [
       "schedule_reminder"
@@ -190,6 +231,7 @@
       "calendar-lite"
     ],
     "行内": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "行包": [

@@ -1,6 +1,6 @@
 {
   "shard": "25",
-  "tokenCount": 67,
+  "tokenCount": 79,
   "tokens": {
     "22": [
       "xiaoai_course_schedule"
@@ -31,7 +31,8 @@
     ],
     "会自": [
       "app_widget",
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "允许焦点通知在背屏显示": [
       "xiaoai_course_schedule"
@@ -51,12 +52,18 @@
     "即查": [
       "bmw_i3_cloud"
     ],
+    "原项目安装说明": [
+      "hyper_transit_island"
+    ],
     "只做": [
       "bmw_i3_cloud",
       "kingxv"
     ],
     "可改": [
       "xiaoai_course_schedule"
+    ],
+    "号线高亮": [
+      "hyper_transit_island"
     ],
     "同一小时最多一次": [
       "bmw_i3_cloud"
@@ -79,17 +86,26 @@
     "对专": [
       "bmw_i3_cloud"
     ],
+    "尚未": [
+      "hyper_transit_island"
+    ],
     "屏错": [
       "bmw_i3_cloud"
     ],
     "并利用动态高度算法自动避让下方时间": [
       "schedule_reminder"
     ],
+    "并确": [
+      "hyper_transit_island"
+    ],
     "成全": [
       "calendar-lite"
     ],
     "我进": [
       "disordered-clock"
+    ],
+    "打包": [
+      "guangshan_beiping"
     ],
     "授权同步时间更新了": [
       "bmw_i3_cloud"
@@ -98,14 +114,21 @@
       "bmw_i3_cloud",
       "yadea_car_control"
     ],
+    "支根": [
+      "hyper_transit_island"
+    ],
     "新授": [
       "bmw_i3_cloud"
     ],
     "新版": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "方缓": [
       "bmw_i3_cloud"
+    ],
+    "旧模": [
+      "hyper_transit_island"
     ],
     "明时": [
       "bmw_i3_cloud"
@@ -113,11 +136,15 @@
     "显示为准": [
       "bmw_i3_cloud"
     ],
+    "显示方式": [
+      "hyper_transit_island"
+    ],
     "本模块不会自动启动": [
       "bmw_i3_cloud"
     ],
     "机上": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "标裁": [
       "xiaoai_course_schedule"
@@ -131,8 +158,20 @@
     "比判": [
       "ecotag"
     ],
+    "法字": [
+      "hyper_transit_island"
+    ],
+    "片要": [
+      "guangshan_beiping"
+    ],
+    "版源": [
+      "hyper_transit_island"
+    ],
     "用到": [
       "bmw_i3_cloud"
+    ],
+    "用新": [
+      "hyper_transit_island"
     ],
     "百分": [
       "yadea_car_control"

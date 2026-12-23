@@ -1,6 +1,6 @@
 {
   "shard": "3b",
-  "tokenCount": 75,
+  "tokenCount": 88,
   "tokens": {
     "60": [
       "xiaoai_course_schedule"
@@ -55,6 +55,9 @@
     "停止": [
       "yadea_car_control"
     ],
+    "入站": [
+      "hyper_transit_island"
+    ],
     "关系": [
       "bmw_i3_cloud"
     ],
@@ -85,7 +88,8 @@
       "schedule_reminder"
     ],
     "匹配": [
-      "business"
+      "business",
+      "hyper_transit_island"
     ],
     "单次提交开启请求": [
       "bmw_i3_cloud"
@@ -115,6 +119,9 @@
     "后用": [
       "bmw_i3_cloud"
     ],
+    "图乘": [
+      "hyper_transit_island"
+    ],
     "地外": [
       "bmw_i3_cloud"
     ],
@@ -129,6 +136,12 @@
     ],
     "失败": [
       "bmw_i3_cloud"
+    ],
+    "孔区": [
+      "guangshan_beiping"
+    ],
+    "学习": [
+      "guangshan_beiping"
     ],
     "容不": [
       "business"
@@ -157,6 +170,12 @@
     "报这": [
       "xiaoai_course_schedule"
     ],
+    "换乘方向和站口": [
+      "hyper_transit_island"
+    ],
+    "提议通过独立通知字段提供只读展示数据": [
+      "hyper_transit_island"
+    ],
     "收数": [
       "yadea_car_control"
     ],
@@ -181,6 +200,9 @@
       "bmw_i3_cloud",
       "xiaoai_course_schedule"
     ],
+    "机演": [
+      "hyper_transit_island"
+    ],
     "样式": [
       "business",
       "xiaoai_course_schedule"
@@ -188,14 +210,23 @@
     "样透": [
       "xiaoai_course_schedule"
     ],
+    "段矩": [
+      "hyper_transit_island"
+    ],
     "源状": [
       "yadea_car_control"
+    ],
+    "演示": [
+      "hyper_transit_island"
     ],
     "焦点通知版": [
       "hyper-pick-up-code-reareye-xiaomi"
     ],
     "瑞幸": [
       "business"
+    ],
+    "白发": [
+      "guangshan_beiping"
     ],
     "的自": [
       "business"
@@ -204,6 +235,9 @@
       "calendar-lite",
       "ecotag",
       "schedule_reminder"
+    ],
+    "真机演示验证了亮屏和自然息屏下的": [
+      "hyper_transit_island"
     ],
     "立即": [
       "bmw_i3_cloud"
@@ -216,6 +250,9 @@
     ],
     "经过": [
       "schedule_reminder"
+    ],
+    "背屏宿主是": [
+      "hyper_transit_island"
     ],
     "航组": [
       "bmw_i3_cloud"
@@ -243,6 +280,9 @@
     ],
     "需车": [
       "bmw_i3_cloud"
+    ],
+    "项不": [
+      "hyper_transit_island"
     ]
   }
 }

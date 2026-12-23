@@ -1,7 +1,10 @@
 {
   "shard": "01",
-  "tokenCount": 55,
+  "tokenCount": 68,
   "tokens": {
+    "48": [
+      "hyper_transit_island"
+    ],
     "app_widget": [
       "app_widget"
     ],
@@ -21,7 +24,17 @@
     "主流": [
       "business"
     ],
+    "习交": [
+      "guangshan_beiping"
+    ],
+    "于上": [
+      "hyper_transit_island"
+    ],
+    "仅供": [
+      "guangshan_beiping"
+    ],
     "从上": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "保仓": [
@@ -39,6 +52,12 @@
     "动态小部件": [
       "schedule_reminder"
     ],
+    "原项目": [
+      "hyper_transit_island"
+    ],
+    "取已": [
+      "hyper_transit_island"
+    ],
     "和数": [
       "bmw_i3_cloud"
     ],
@@ -49,6 +68,7 @@
       "bmw_i3_cloud"
     ],
     "因此": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "在背": [
@@ -64,6 +84,12 @@
     ],
     "块仍": [
       "xiaoai_course_schedule"
+    ],
+    "块配": [
+      "hyper_transit_island"
+    ],
+    "将换": [
+      "hyper_transit_island"
     ],
     "屏日": [
       "calendar-lite",
@@ -88,6 +114,9 @@
     "强制": [
       "xiaoai_course_schedule"
     ],
+    "换图": [
+      "guangshan_beiping"
+    ],
     "据未": [
       "bmw_i3_cloud"
     ],
@@ -100,6 +129,8 @@
       "calendar-lite",
       "course_schedule",
       "ecotag",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "uriroute_deviceinfo",
       "weather",
       "xiaoai_course_schedule",
@@ -107,7 +138,8 @@
       "yuzhouhangxian"
     ],
     "机时": [
-      "ecotag"
+      "ecotag",
+      "guangshan_beiping"
     ],
     "汽车图片": [
       "bmw_i3_cloud"
@@ -115,9 +147,13 @@
     "注册": [
       "bmw_i3_cloud"
     ],
+    "海风五景": [
+      "guangshan_beiping"
+    ],
     "版本": [
       "app_widget",
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "uriroute_deviceinfo",
       "xiaoai_course_schedule",
@@ -141,6 +177,9 @@
     ],
     "示其": [
       "uriroute_deviceinfo"
+    ],
+    "示时": [
+      "hyper_transit_island"
     ],
     "端包": [
       "bmw_i3_cloud"
@@ -172,6 +211,9 @@
     "认在": [
       "uriroute_deviceinfo"
     ],
+    "设为": [
+      "guangshan_beiping"
+    ],
     "车辆支持哪些远程服务": [
       "bmw_i3_cloud"
     ],
@@ -181,6 +223,9 @@
     "重心": [
       "schedule_reminder"
     ],
+    "铁南": [
+      "hyper_transit_island"
+    ],
     "闰年": [
       "calendar-lite"
     ],
@@ -188,7 +233,8 @@
       "ecotag"
     ],
     "预览": [
-      "ecotag"
+      "ecotag",
+      "guangshan_beiping"
     ]
   }
 }

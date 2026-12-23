@@ -1,12 +1,15 @@
 {
   "shard": "0d",
-  "tokenCount": 72,
+  "tokenCount": 81,
   "tokens": {
     "00": [
       "bmw_i3_cloud"
     ],
     "are": [
       "music"
+    ],
+    "guangshanbeipingbizhi": [
+      "guangshan_beiping"
     ],
     "hyper-pick-up-code": [
       "hyper-pick-up-code"
@@ -64,11 +67,17 @@
     "历焦": [
       "schedule_reminder"
     ],
+    "叉翻": [
+      "guangshan_beiping"
+    ],
     "取时": [
       "bmw_i3_cloud"
     ],
     "取状": [
       "bmw_i3_cloud"
+    ],
+    "叠加": [
+      "guangshan_beiping"
     ],
     "可等待下一个允许更新的整点": [
       "bmw_i3_cloud"
@@ -90,10 +99,17 @@
     ],
     "完整": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "weather"
+    ],
+    "导航展示数据来自": [
+      "hyper_transit_island"
     ],
     "将左": [
       "calendar-lite"
+    ],
+    "层通": [
+      "hyper_transit_island"
     ],
     "屏卡": [
       "bmw_i3_cloud"
@@ -101,6 +117,9 @@
     "屏模": [
       "business",
       "uriroute_deviceinfo"
+    ],
+    "已上": [
+      "hyper_transit_island"
     ],
     "并首": [
       "yuzhouhangxian"
@@ -116,6 +135,9 @@
     ],
     "开销": [
       "xiaoai_course_schedule"
+    ],
+    "想保": [
+      "hyper_transit_island"
     ],
     "所需": [
       "bmw_i3_cloud"
@@ -136,6 +158,7 @@
       "bmw_i3_cloud",
       "business",
       "ecotag",
+      "hyper_transit_island",
       "schedule_reminder",
       "weather",
       "xiaoai_course_schedule",
@@ -169,6 +192,7 @@
       "bmw_i3_cloud"
     ],
     "测试": [
+      "hyper_transit_island",
       "hyper-pick-up-code"
     ],
     "熄屏倒计时": [
@@ -195,9 +219,13 @@
     ],
     "的背": [
       "business",
+      "hyper_transit_island",
       "uriroute_deviceinfo",
       "weather",
       "xiaoai_course_schedule"
+    ],
+    "真机背屏": [
+      "hyper_transit_island"
     ],
     "示已": [
       "bmw_i3_cloud"
@@ -214,6 +242,9 @@
     "详细": [
       "bmw_i3_cloud"
     ],
+    "走到": [
+      "hyper_transit_island"
+    ],
     "车辆": [
       "bmw_i3_cloud",
       "yadea_car_control"
@@ -226,6 +257,7 @@
     ],
     "进入": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "schedule_reminder",
       "weather"

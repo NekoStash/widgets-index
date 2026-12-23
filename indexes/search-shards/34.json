@@ -1,7 +1,10 @@
 {
   "shard": "34",
-  "tokenCount": 65,
+  "tokenCount": 72,
   "tokens": {
+    "65": [
+      "hyper_transit_island"
+    ],
     "code": [
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi"
@@ -25,7 +28,9 @@
       "weather"
     ],
     "zip": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "guangshan_beiping",
+      "hyper_transit_island"
     ],
     "上次": [
       "bmw_i3_cloud"
@@ -68,6 +73,9 @@
     "和字": [
       "bmw_i3_cloud"
     ],
+    "块只": [
+      "hyper_transit_island"
+    ],
     "处理授权后": [
       "bmw_i3_cloud"
     ],
@@ -77,6 +85,9 @@
     ],
     "家电": [
       "ecotag"
+    ],
+    "容版": [
+      "hyper_transit_island"
     ],
     "对授": [
       "bmw_i3_cloud"
@@ -97,6 +108,9 @@
     "整点更新计划和最近车况状态": [
       "bmw_i3_cloud"
     ],
+    "新打": [
+      "guangshan_beiping"
+    ],
     "时页": [
       "xiaoai_course_schedule"
     ],
@@ -105,6 +119,9 @@
     ],
     "有变": [
       "bmw_i3_cloud"
+    ],
+    "本号": [
+      "hyper_transit_island"
     ],
     "权与": [
       "bmw_i3_cloud"
@@ -130,6 +147,9 @@
     "点版": [
       "schedule_reminder"
     ],
+    "狐耳": [
+      "guangshan_beiping"
+    ],
     "王茶": [
       "business"
     ],
@@ -141,6 +161,7 @@
     ],
     "的是": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "uriroute_deviceinfo"
     ],
     "的路": [
@@ -151,6 +172,8 @@
     ],
     "目前": [
       "business",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "mishare",
       "yadea_car_control"
     ],
@@ -182,6 +205,9 @@
     "节点": [
       "business"
     ],
+    "要走": [
+      "hyper_transit_island"
+    ],
     "该壁纸从系统中提取": [
       "dragon_scales_clock"
     ],
@@ -210,7 +236,8 @@
       "weather"
     ],
     "阶段": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "限决": [
       "bmw_i3_cloud"

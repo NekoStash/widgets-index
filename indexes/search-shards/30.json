@@ -1,7 +1,10 @@
 {
   "shard": "30",
-  "tokenCount": 79,
+  "tokenCount": 93,
   "tokens": {
+    "409": [
+      "hyper_transit_island"
+    ],
     "equipped": [
       "music"
     ],
@@ -22,6 +25,9 @@
     ],
     "一屏": [
       "bmw_i3_cloud"
+    ],
+    "上仍": [
+      "hyper_transit_island"
     ],
     "上复": [
       "bmw_i3_cloud"
@@ -50,6 +56,9 @@
     "你是": [
       "weather"
     ],
+    "供只": [
+      "hyper_transit_island"
+    ],
     "依托": [
       "business"
     ],
@@ -61,6 +70,7 @@
       "uriroute_deviceinfo"
     ],
     "写的": [
+      "guangshan_beiping",
       "hyper-pick-up-code"
     ],
     "删掉后背屏会收不到卡片": [
@@ -91,6 +101,9 @@
     "另有": [
       "xiaoai_course_schedule"
     ],
+    "可从": [
+      "hyper_transit_island"
+    ],
     "可明": [
       "bmw_i3_cloud"
     ],
@@ -109,6 +122,9 @@
     "天气": [
       "weather"
     ],
+    "妙享背屏用的": [
+      "guangshan_beiping"
+    ],
     "屏帮": [
       "back_screen_desktop"
     ],
@@ -122,6 +138,9 @@
     "应用卡": [
       "app_widget"
     ],
+    "心客": [
+      "hyper_transit_island"
+    ],
     "性化": [
       "xiaoai_course_schedule"
     ],
@@ -131,6 +150,9 @@
     "或改": [
       "weather"
     ],
+    "拟图": [
+      "hyper_transit_island"
+    ],
     "排查": [
       "bmw_i3_cloud"
     ],
@@ -139,9 +161,13 @@
     ],
     "文件": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "uriroute_deviceinfo",
       "xiaoai_course_schedule",
       "yadea_car_control"
+    ],
+    "斜手": [
+      "guangshan_beiping"
     ],
     "星图": [
       "yuzhouhangxian"
@@ -161,6 +187,9 @@
       "schedule_reminder",
       "weather",
       "xiaoai_course_schedule"
+    ],
+    "来到": [
+      "hyper_transit_island"
     ],
     "板实": [
       "xiaoai_course_schedule"
@@ -192,6 +221,12 @@
     "片并": [
       "bmw_i3_cloud"
     ],
+    "现可从上面的正式": [
+      "hyper_transit_island"
+    ],
+    "留的": [
+      "hyper_transit_island"
+    ],
     "的调": [
       "bmw_i3_cloud"
     ],
@@ -203,6 +238,9 @@
     ],
     "示汽": [
       "bmw_i3_cloud"
+    ],
+    "立通": [
+      "hyper_transit_island"
     ],
     "米互": [
       "mishare"
@@ -245,10 +283,17 @@
     ],
     "配合": [
       "calendar-lite",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "针对包名": [
       "business"
+    ],
+    "间平": [
+      "guangshan_beiping"
+    ],
+    "高德": [
+      "hyper_transit_island"
     ]
   }
 }

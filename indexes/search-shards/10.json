@@ -1,6 +1,6 @@
 {
   "shard": "10",
-  "tokenCount": 71,
+  "tokenCount": 80,
   "tokens": {
     "burger": [
       "business"
@@ -22,6 +22,9 @@
     ],
     "不代表官方": [
       "bmw_i3_cloud"
+    ],
+    "不用": [
+      "hyper_transit_island"
     ],
     "与模": [
       "xiaoai_course_schedule"
@@ -56,6 +59,9 @@
     "后台任务分别运行": [
       "bmw_i3_cloud"
     ],
+    "向和": [
+      "hyper_transit_island"
+    ],
     "听逻": [
       "schedule_reminder"
     ],
@@ -86,6 +92,9 @@
       "ecotag",
       "schedule_reminder"
     ],
+    "对摄": [
+      "guangshan_beiping"
+    ],
     "小于": [
       "uriroute_deviceinfo"
     ],
@@ -102,12 +111,20 @@
       "bmw_i3_cloud",
       "xiaoai_course_schedule"
     ],
+    "张图之间平滑翻页": [
+      "guangshan_beiping"
+    ],
     "态拼": [
       "weather"
     ],
+    "或站": [
+      "hyper_transit_island"
+    ],
     "手机": [
       "bmw_i3_cloud",
-      "business"
+      "business",
+      "guangshan_beiping",
+      "hyper_transit_island"
     ],
     "技术": [
       "bmw_i3_cloud"
@@ -141,6 +158,7 @@
     ],
     "来源": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "查隐": [
@@ -164,10 +182,16 @@
     "的嗅探逻辑": [
       "calendar-lite"
     ],
+    "的正": [
+      "hyper_transit_island"
+    ],
     "真实": [
       "calendar-lite",
       "schedule_reminder",
       "weather"
+    ],
+    "知提": [
+      "hyper_transit_island"
     ],
     "视觉": [
       "business",
@@ -185,11 +209,17 @@
     "置极": [
       "weather"
     ],
+    "翻到小米手机背面就能看路线和换乘提示": [
+      "hyper_transit_island"
+    ],
     "自配": [
       "bmw_i3_cloud"
     ],
     "藏与": [
       "calendar-lite"
+    ],
+    "行岛": [
+      "hyper_transit_island"
     ],
     "调节": [
       "bmw_i3_cloud"

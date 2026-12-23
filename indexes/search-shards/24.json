@@ -1,6 +1,6 @@
 {
   "shard": "24",
-  "tokenCount": 56,
+  "tokenCount": 63,
   "tokens": {
     "98": [
       "xiaoai_course_schedule"
@@ -14,11 +14,17 @@
     "上滑": [
       "kingxv"
     ],
+    "人模": [
+      "hyper_transit_island"
+    ],
     "仍提示过期": [
       "bmw_i3_cloud"
     ],
     "余存": [
       "ecotag"
+    ],
+    "倾斜手机时在": [
+      "guangshan_beiping"
     ],
     "光动": [
       "ecotag"
@@ -47,6 +53,12 @@
     "块通": [
       "business"
     ],
+    "外步": [
+      "hyper_transit_island"
+    ],
+    "字节数": [
+      "hyper_transit_island"
+    ],
     "安全": [
       "calendar-lite",
       "schedule_reminder"
@@ -68,10 +80,14 @@
     "德基": [
       "business"
     ],
+    "或以": [
+      "hyper_transit_island"
+    ],
     "持开": [
       "yadea_car_control"
     ],
     "按": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "操作提示约": [
@@ -91,6 +107,9 @@
     ],
     "权设": [
       "bmw_i3_cloud"
+    ],
+    "栅背": [
+      "guangshan_beiping"
     ],
     "此广": [
       "yadea_car_control"
@@ -132,13 +151,15 @@
       "bmw_i3_cloud"
     ],
     "自己": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "若未匹配到已知品牌": [
       "business"
     ],
     "读取": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "课中": [
       "xiaoai_course_schedule"
@@ -154,6 +175,9 @@
     ],
     "遮蔽": [
       "bmw_i3_cloud"
+    ],
+    "铺满": [
+      "guangshan_beiping"
     ],
     "际行": [
       "bmw_i3_cloud"

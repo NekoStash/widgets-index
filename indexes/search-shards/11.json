@@ -1,6 +1,6 @@
 {
   "shard": "11",
-  "tokenCount": 59,
+  "tokenCount": 68,
   "tokens": {
     "flue": [
       "back_screen_desktop"
@@ -41,6 +41,9 @@
     "义副": [
       "ecotag"
     ],
+    "乘公": [
+      "hyper_transit_island"
+    ],
     "从": [
       "bmw_i3_cloud"
     ],
@@ -56,6 +59,9 @@
     "分割": [
       "xiaoai_course_schedule"
     ],
+    "到两": [
+      "hyper_transit_island"
+    ],
     "到令": [
       "bmw_i3_cloud"
     ],
@@ -64,6 +70,7 @@
     ],
     "历史": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "参与": [
@@ -80,6 +87,9 @@
     ],
     "备续": [
       "weather"
+    ],
+    "外换": [
+      "hyper_transit_island"
     ],
     "并暂": [
       "weather"
@@ -117,8 +127,12 @@
     "显示今日步数": [
       "ecotag"
     ],
+    "更换图片要用": [
+      "guangshan_beiping"
+    ],
     "有可": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "本检": [
       "bmw_i3_cloud"
@@ -128,6 +142,12 @@
     ],
     "染天": [
       "weather"
+    ],
+    "段进": [
+      "hyper_transit_island"
+    ],
+    "点沿": [
+      "hyper_transit_island"
     ],
     "的优": [
       "calendar-lite"
@@ -150,6 +170,9 @@
     "第一": [
       "calendar-lite"
     ],
+    "米光": [
+      "guangshan_beiping"
+    ],
     "统日": [
       "weather"
     ],
@@ -161,6 +184,9 @@
     ],
     "背屏天气": [
       "weather"
+    ],
+    "自然": [
+      "hyper_transit_island"
     ],
     "藏电": [
       "ecotag"
@@ -189,6 +215,9 @@
     ],
     "间表": [
       "bmw_i3_cloud"
+    ],
+    "顶层": [
+      "hyper_transit_island"
     ],
     "题第": [
       "xiaoai_course_schedule"

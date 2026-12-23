@@ -1,6 +1,6 @@
 {
   "shard": "3e",
-  "tokenCount": 70,
+  "tokenCount": 80,
   "tokens": {
     "296px": [
       "xiaoai_course_schedule"
@@ -21,7 +21,9 @@
       "weather"
     ],
     "release": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "guangshan_beiping",
+      "hyper_transit_island"
     ],
     "xiaoai-course-backscreen": [
       "xiaoai_course_schedule"
@@ -30,13 +32,17 @@
       "bmw_i3_cloud"
     ],
     "下一": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "与进": [
       "business"
     ],
     "专用": [
       "bmw_i3_cloud"
+    ],
+    "两项": [
+      "hyper_transit_island"
     ],
     "个时间段": [
       "weather"
@@ -61,6 +67,7 @@
     ],
     "像头": [
       "calendar-lite",
+      "guangshan_beiping",
       "schedule_reminder",
       "xiaoai_course_schedule"
     ],
@@ -96,6 +103,7 @@
     ],
     "实测": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "小": [
@@ -113,6 +121,7 @@
     "展示": [
       "bmw_i3_cloud",
       "ecotag",
+      "hyper_transit_island",
       "mishare",
       "weather",
       "yadea_car_control"
@@ -149,8 +158,14 @@
       "ecotag",
       "schedule_reminder"
     ],
+    "方显": [
+      "hyper_transit_island"
+    ],
     "月天数": [
       "calendar-lite"
+    ],
+    "来自": [
+      "hyper_transit_island"
     ],
     "析必": [
       "xiaoai_course_schedule"
@@ -176,6 +191,12 @@
     "级背": [
       "business"
     ],
+    "线的": [
+      "hyper_transit_island"
+    ],
+    "组件最低版本号": [
+      "hyper_transit_island"
+    ],
     "网状": [
       "bmw_i3_cloud"
     ],
@@ -185,8 +206,14 @@
     "蓝色竖线随内容高度自适应": [
       "xiaoai_course_schedule"
     ],
+    "行模": [
+      "hyper_transit_island"
+    ],
     "规则": [
       "xiaoai_course_schedule"
+    ],
+    "证了": [
+      "hyper_transit_island"
     ],
     "起止时间": [
       "xiaoai_course_schedule"
@@ -194,15 +221,26 @@
     "车型自定义车控": [
       "bmw_i3_cloud"
     ],
+    "过独": [
+      "hyper_transit_island"
+    ],
+    "进入站外换乘后": [
+      "hyper_transit_island"
+    ],
     "通过": [
       "bmw_i3_cloud",
       "business",
       "calendar-lite",
       "ecotag",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "schedule_reminder",
       "weather",
       "yadea_car_control",
       "yuzhouhangxian"
+    ],
+    "配套模块要求": [
+      "hyper_transit_island"
     ],
     "重排": [
       "xiaoai_course_schedule"

@@ -1,12 +1,15 @@
 {
   "shard": "2f",
-  "tokenCount": 54,
+  "tokenCount": 70,
   "tokens": {
     "active": [
       "music"
     ],
     "between": [
       "music"
+    ],
+    "hyper_transit_island": [
+      "hyper_transit_island"
     ],
     "luckin": [
       "business"
@@ -22,6 +25,7 @@
       "weather"
     ],
     "下载组件": [
+      "hyper_transit_island",
       "hyper-pick-up-code"
     ],
     "与此": [
@@ -33,9 +37,15 @@
     "为高": [
       "schedule_reminder"
     ],
+    "主是": [
+      "hyper_transit_island"
+    ],
     "了背": [
       "disordered-clock",
       "yuzhouhangxian"
+    ],
+    "仍显示图片": [
+      "guangshan_beiping"
     ],
     "从此": [
       "yuzhouhangxian"
@@ -74,8 +84,17 @@
     "变量名": [
       "ecotag"
     ],
+    "叠加竖向光栅条纹与轻微视差": [
+      "guangshan_beiping"
+    ],
     "号权": [
       "bmw_i3_cloud"
+    ],
+    "向光": [
+      "guangshan_beiping"
+    ],
+    "头挖": [
+      "guangshan_beiping"
     ],
     "奖作": [
       "yuzhouhangxian"
@@ -83,11 +102,18 @@
     "字单行": [
       "xiaoai_course_schedule"
     ],
+    "客运": [
+      "hyper_transit_island"
+    ],
     "宿主": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "尝试读取车况": [
       "bmw_i3_cloud"
+    ],
+    "屏下": [
+      "hyper_transit_island"
     ],
     "已开机": [
       "yadea_car_control"
@@ -103,7 +129,8 @@
     ],
     "提示": [
       "bmw_i3_cloud",
-      "business"
+      "business",
+      "hyper_transit_island"
     ],
     "搭配": [
       "course_schedule",
@@ -114,6 +141,9 @@
     ],
     "有绑": [
       "bmw_i3_cloud"
+    ],
+    "未合": [
+      "hyper_transit_island"
     ],
     "未授": [
       "bmw_i3_cloud"
@@ -154,8 +184,23 @@
     "示存": [
       "ecotag"
     ],
+    "站外步行": [
+      "hyper_transit_island"
+    ],
+    "粉发": [
+      "guangshan_beiping"
+    ],
+    "给模": [
+      "hyper_transit_island"
+    ],
     "色加": [
       "xiaoai_course_schedule"
+    ],
+    "色素": [
+      "guangshan_beiping"
+    ],
+    "节数": [
+      "hyper_transit_island"
     ],
     "裁边": [
       "xiaoai_course_schedule"
@@ -163,8 +208,14 @@
     "要点": [
       "xiaoai_course_schedule"
     ],
+    "认分": [
+      "hyper_transit_island"
+    ],
     "认将": [
       "calendar-lite"
+    ],
+    "走多": [
+      "hyper_transit_island"
     ],
     "这条": [
       "xiaoai_course_schedule"

@@ -1,6 +1,6 @@
 {
   "shard": "2c",
-  "tokenCount": 66,
+  "tokenCount": 74,
   "tokens": {
     "56327": [
       "bmw_i3_cloud"
@@ -10,6 +10,7 @@
     ],
     "android": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "schedule_reminder"
     ],
     "app": [
@@ -25,10 +26,14 @@
       "disordered-clock"
     ],
     "island": [
-      "business"
+      "business",
+      "hyper_transit_island"
     ],
     "xiaomi-rearscreen-weather": [
       "weather"
+    ],
+    "一画": [
+      "hyper_transit_island"
     ],
     "上方": [
       "xiaoai_course_schedule"
@@ -60,6 +65,7 @@
       "business"
     ],
     "到下": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "古茗": [
@@ -70,6 +76,9 @@
     ],
     "基准单位划为禁区": [
       "calendar-lite"
+    ],
+    "完整缺失": [
+      "hyper_transit_island"
     ],
     "宝马": [
       "bmw_i3_cloud"
@@ -95,6 +104,7 @@
       "bmw_i3_cloud"
     ],
     "屏通": [
+      "hyper_transit_island",
       "mishare"
     ],
     "度白": [
@@ -143,22 +153,38 @@
     "检查后台运行库及启动已有计划": [
       "bmw_i3_cloud"
     ],
+    "段直": [
+      "hyper_transit_island"
+    ],
+    "清除": [
+      "hyper_transit_island"
+    ],
     "激活": [
       "mishare",
       "pickup",
       "schedule_reminder"
     ],
+    "用高德地图乘公交": [
+      "hyper_transit_island"
+    ],
     "目录": [
       "bmw_i3_cloud",
       "business",
+      "hyper_transit_island",
       "uriroute_deviceinfo",
       "weather"
     ],
     "知的": [
       "yuzhouhangxian"
     ],
+    "知组": [
+      "hyper_transit_island"
+    ],
     "知规": [
       "xiaoai_course_schedule"
+    ],
+    "站数": [
+      "hyper_transit_island"
     ],
     "等开": [
       "weather"
@@ -177,6 +203,8 @@
       "course_schedule",
       "disordered-clock",
       "ecotag",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi",
       "kingxv",
@@ -205,6 +233,9 @@
     ],
     "要您": [
       "app_widget"
+    ],
+    "要用": [
+      "guangshan_beiping"
     ],
     "让你": [
       "business"

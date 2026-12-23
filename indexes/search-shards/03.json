@@ -1,6 +1,6 @@
 {
   "shard": "03",
-  "tokenCount": 67,
+  "tokenCount": 79,
   "tokens": {
     "251": [
       "xiaoai_course_schedule"
@@ -10,6 +10,9 @@
     ],
     "disordered-clock": [
       "disordered-clock"
+    ],
+    "guangshan": [
+      "guangshan_beiping"
     ],
     "json": [
       "yadea_car_control"
@@ -21,6 +24,7 @@
       "music"
     ],
     "rear": [
+      "guangshan_beiping",
       "music"
     ],
     "transitions": [
@@ -33,7 +37,8 @@
       "bmw_i3_cloud"
     ],
     "不等": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "与一": [
       "bmw_i3_cloud"
@@ -46,6 +51,7 @@
     ],
     "保留": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "xiaoai_course_schedule",
       "yuzhouhangxian"
     ],
@@ -53,7 +59,11 @@
       "mishare"
     ],
     "最低": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
+    ],
+    "准备支持背屏的小米": [
+      "hyper_transit_island"
     ],
     "分辨": [
       "weather"
@@ -66,6 +76,9 @@
     ],
     "副屏": [
       "weather"
+    ],
+    "动摆": [
+      "guangshan_beiping"
     ],
     "动识": [
       "business"
@@ -85,11 +98,23 @@
     "双机": [
       "ecotag"
     ],
+    "史组": [
+      "hyper_transit_island"
+    ],
     "右滑返回信息卡片": [
       "yadea_car_control"
     ],
+    "商用": [
+      "guangshan_beiping"
+    ],
+    "地图": [
+      "hyper_transit_island"
+    ],
     "外观说明": [
       "bmw_i3_cloud"
+    ],
+    "多远": [
+      "hyper_transit_island"
     ],
     "存储空间": [
       "ecotag",
@@ -103,6 +128,9 @@
     ],
     "对该": [
       "xiaoai_course_schedule"
+    ],
+    "导航": [
+      "hyper_transit_island"
     ],
     "屏支": [
       "xiaoai_course_schedule"
@@ -126,6 +154,8 @@
       "bmw_i3_cloud",
       "business",
       "calendar-lite",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "schedule_reminder",
       "weather"
     ],
@@ -135,8 +165,14 @@
     "才按": [
       "xiaoai_course_schedule"
     ],
+    "扩展": [
+      "hyper_transit_island"
+    ],
     "找到": [
       "back_screen_desktop"
+    ],
+    "摆动": [
+      "guangshan_beiping"
     ],
     "摆轨": [
       "weather"
@@ -156,11 +192,16 @@
     "比": [
       "xiaoai_course_schedule"
     ],
+    "点来": [
+      "hyper_transit_island"
+    ],
     "点查": [
       "bmw_i3_cloud"
     ],
     "理器": [
       "bmw_i3_cloud",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "hyper-pick-up-code"
     ],
     "电流": [
@@ -205,6 +246,9 @@
     ],
     "车辆信息并在小米背屏展示的组件": [
       "bmw_i3_cloud"
+    ],
+    "这些演示": [
+      "hyper_transit_island"
     ],
     "适应": [
       "business",

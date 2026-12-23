@@ -1,7 +1,10 @@
 {
   "shard": "1d",
-  "tokenCount": 76,
+  "tokenCount": 85,
   "tokens": {
+    "976": [
+      "guangshan_beiping"
+    ],
     "90caf9": [
       "schedule_reminder"
     ],
@@ -87,12 +90,18 @@
     "划为": [
       "calendar-lite"
     ],
+    "到无": [
+      "hyper_transit_island"
+    ],
     "加新": [
       "business",
       "weather"
     ],
     "助手": [
       "xiaoai_course_schedule"
+    ],
+    "南站": [
+      "hyper_transit_island"
     ],
     "取车": [
       "bmw_i3_cloud"
@@ -109,12 +118,18 @@
     "图片加载失败时保留默认车图": [
       "bmw_i3_cloud"
     ],
+    "在高": [
+      "hyper_transit_island"
+    ],
     "存储": [
       "ecotag",
       "uriroute_deviceinfo"
     ],
     "小爱": [
       "xiaoai_course_schedule"
+    ],
+    "属于": [
+      "hyper_transit_island"
     ],
     "已正确启用并获得所需": [
       "bmw_i3_cloud"
@@ -141,11 +156,17 @@
     "或车": [
       "bmw_i3_cloud"
     ],
+    "投稿": [
+      "hyper_transit_island"
+    ],
     "收了": [
       "bmw_i3_cloud"
     ],
     "放置": [
       "business"
+    ],
+    "文件校验": [
+      "hyper_transit_island"
     ],
     "方逻": [
       "bmw_i3_cloud"
@@ -176,6 +197,9 @@
     ],
     "理状": [
       "weather"
+    ],
+    "用高": [
+      "hyper_transit_island"
     ],
     "画引": [
       "business",
@@ -221,6 +245,9 @@
     "请根": [
       "weather"
     ],
+    "读展": [
+      "hyper_transit_island"
+    ],
     "辆时": [
       "bmw_i3_cloud"
     ],
@@ -228,10 +255,12 @@
       "schedule_reminder"
     ],
     "这些": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "配套": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "雅迪车控": [
       "yadea_car_control"

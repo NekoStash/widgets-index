@@ -1,12 +1,13 @@
 {
   "shard": "31",
-  "tokenCount": 76,
+  "tokenCount": 85,
   "tokens": {
     "17": [
       "bmw_i3_cloud",
       "business",
       "calendar-lite",
       "course_schedule",
+      "guangshan_beiping",
       "schedule_reminder",
       "weather",
       "xiaoai_course_schedule"
@@ -29,6 +30,12 @@
     ],
     "一点点": [
       "business"
+    ],
+    "上时": [
+      "hyper_transit_island"
+    ],
+    "上架": [
+      "hyper_transit_island"
     ],
     "不跳": [
       "bmw_i3_cloud"
@@ -78,8 +85,12 @@
       "app_widget",
       "back_screen_desktop",
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "xiaoai_course_schedule",
       "yadea_car_control"
+    ],
+    "原包": [
+      "hyper_transit_island"
     ],
     "及其": [
       "business",
@@ -98,7 +109,8 @@
       "yuzhouhangxian"
     ],
     "同一": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "否已": [
       "bmw_i3_cloud",
@@ -106,6 +118,9 @@
     ],
     "和最": [
       "bmw_i3_cloud"
+    ],
+    "器导": [
+      "guangshan_beiping"
     ],
     "在该时间段一定不会联网": [
       "bmw_i3_cloud"
@@ -117,7 +132,8 @@
       "calendar-lite"
     ],
     "外观": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "存同": [
       "bmw_i3_cloud"
@@ -130,6 +146,7 @@
     ],
     "屏展": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "yadea_car_control"
     ],
     "屏幕": [
@@ -161,6 +178,9 @@
     "据通": [
       "yadea_car_control"
     ],
+    "接下": [
+      "hyper_transit_island"
+    ],
     "推导": [
       "calendar-lite"
     ],
@@ -179,6 +199,9 @@
       "business",
       "weather"
     ],
+    "新组": [
+      "hyper_transit_island"
+    ],
     "日程": [
       "schedule_reminder"
     ],
@@ -186,7 +209,8 @@
       "bmw_i3_cloud"
     ],
     "查看": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "标位": [
       "xiaoai_course_schedule"
@@ -197,6 +221,9 @@
     "欢迎": [
       "kingxv",
       "weather"
+    ],
+    "沿用原数据": [
+      "hyper_transit_island"
     ],
     "焦点通知": [
       "schedule_reminder"
@@ -242,12 +269,18 @@
     "认变": [
       "xiaoai_course_schedule"
     ],
+    "议通": [
+      "hyper_transit_island"
+    ],
     "记的": [
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi"
     ],
     "询与": [
       "bmw_i3_cloud"
+    ],
+    "路即将换乘": [
+      "hyper_transit_island"
     ],
     "车已": [
       "bmw_i3_cloud"

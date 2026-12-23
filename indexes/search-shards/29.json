@@ -1,6 +1,6 @@
 {
   "shard": "29",
-  "tokenCount": 81,
+  "tokenCount": 88,
   "tokens": {
     "bmw_subsceen_card": [
       "bmw_i3_cloud"
@@ -35,11 +35,17 @@
     "一行": [
       "xiaoai_course_schedule"
     ],
+    "下载配套模块": [
+      "hyper_transit_island"
+    ],
     "不再显示节次与教师": [
       "xiaoai_course_schedule"
     ],
     "不立": [
       "bmw_i3_cloud"
+    ],
+    "两张": [
+      "hyper_transit_island"
     ],
     "也能": [
       "business"
@@ -98,6 +104,7 @@
       "schedule_reminder"
     ],
     "块内": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "外": [
@@ -127,6 +134,7 @@
     "平滑": [
       "business",
       "calendar-lite",
+      "guangshan_beiping",
       "schedule_reminder",
       "weather"
     ],
@@ -138,6 +146,12 @@
     ],
     "态生": [
       "calendar-lite"
+    ],
+    "息不": [
+      "hyper_transit_island"
+    ],
+    "或": [
+      "guangshan_beiping"
     ],
     "拉起": [
       "bmw_i3_cloud"
@@ -178,6 +192,7 @@
     ],
     "模板": [
       "bmw_i3_cloud",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "xiaoai_course_schedule"
     ],
@@ -199,6 +214,7 @@
     "特性": [
       "business",
       "calendar-lite",
+      "guangshan_beiping",
       "schedule_reminder",
       "weather"
     ],
@@ -207,7 +223,12 @@
     ],
     "用的": [
       "bmw_i3_cloud",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "uriroute_deviceinfo"
+    ],
+    "示图": [
+      "guangshan_beiping"
     ],
     "示课": [
       "course_schedule",
@@ -243,6 +264,12 @@
     ],
     "负载为": [
       "uriroute_deviceinfo"
+    ],
+    "车上": [
+      "hyper_transit_island"
+    ],
+    "转乘": [
+      "hyper_transit_island"
     ],
     "轮询": [
       "bmw_i3_cloud"

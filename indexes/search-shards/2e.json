@@ -1,6 +1,6 @@
 {
   "shard": "2e",
-  "tokenCount": 59,
+  "tokenCount": 64,
   "tokens": {
     "custom": [
       "music"
@@ -56,6 +56,9 @@
     "卡片位置": [
       "xiaoai_course_schedule"
     ],
+    "及切": [
+      "hyper_transit_island"
+    ],
     "在不": [
       "weather"
     ],
@@ -76,6 +79,9 @@
     ],
     "屏交": [
       "weather"
+    ],
+    "已有可用环境不用重装": [
+      "hyper_transit_island"
     ],
     "已锁车": [
       "yadea_car_control"
@@ -109,7 +115,8 @@
       "weather"
     ],
     "根目": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "每个卡片和应用卡都是独立的": [
       "app_widget"
@@ -119,6 +126,9 @@
     ],
     "泡茶": [
       "business"
+    ],
+    "用重": [
+      "hyper_transit_island"
     ],
     "白色": [
       "schedule_reminder",
@@ -179,9 +189,16 @@
     "配合课程表超级岛模块": [
       "xiaoai_course_schedule"
     ],
+    "重点切到下一条地铁线": [
+      "hyper_transit_island"
+    ],
+    "际通": [
+      "hyper_transit_island"
+    ],
     "项目": [
       "bmw_i3_cloud",
       "calendar-lite",
+      "hyper_transit_island",
       "mishare",
       "pickup",
       "schedule_reminder",

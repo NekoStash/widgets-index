@@ -1,6 +1,6 @@
 {
   "shard": "37",
-  "tokenCount": 62,
+  "tokenCount": 68,
   "tokens": {
     "extracts": [
       "music"
@@ -17,6 +17,9 @@
     ],
     "releases": [
       "bmw_i3_cloud"
+    ],
+    "上运": [
+      "hyper_transit_island"
     ],
     "不占普通桌面或负一屏面积": [
       "bmw_i3_cloud"
@@ -35,7 +38,8 @@
       "yuzhouhangxian"
     ],
     "件的": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "件预": [
       "xiaoai_course_schedule"
@@ -73,6 +77,9 @@
     "原样透传给": [
       "xiaoai_course_schedule"
     ],
+    "各段进度": [
+      "hyper_transit_island"
+    ],
     "名单": [
       "hyper-pick-up-code-reareye-xiaomi"
     ],
@@ -104,6 +111,8 @@
       "course_schedule",
       "dragon_scales_clock",
       "ecotag",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "hyper-pick-up-code-reareye-xiaomi",
       "mishare",
@@ -121,6 +130,9 @@
     "属背": [
       "weather"
     ],
+    "己发": [
+      "hyper_transit_island"
+    ],
     "并启动整点调度器和隐藏宿主": [
       "bmw_i3_cloud"
     ],
@@ -129,6 +141,9 @@
     ],
     "情复": [
       "bmw_i3_cloud"
+    ],
+    "时的": [
+      "hyper_transit_island"
     ],
     "智能嗅探": [
       "schedule_reminder"
@@ -153,6 +168,9 @@
     ],
     "特点": [
       "uriroute_deviceinfo"
+    ],
+    "的回": [
+      "hyper_transit_island"
     ],
     "的实": [
       "bmw_i3_cloud"
@@ -200,7 +218,11 @@
     ],
     "选择": [
       "bmw_i3_cloud",
+      "guangshan_beiping",
       "xiaoai_course_schedule"
+    ],
+    "通知没有提供的信息不会补造": [
+      "hyper_transit_island"
     ],
     "通过广播接收数据": [
       "yadea_car_control"

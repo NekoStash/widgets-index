@@ -1,6 +1,6 @@
 {
   "shard": "0f",
-  "tokenCount": 62,
+  "tokenCount": 70,
   "tokens": {
     "reminder": [
       "schedule_reminder"
@@ -24,17 +24,27 @@
     "互传": [
       "mishare"
     ],
+    "以及可用的": [
+      "hyper_transit_island"
+    ],
     "任意": [
+      "hyper_transit_island",
       "hyper-pick-up-code"
     ],
     "光影": [
       "weather"
+    ],
+    "其作": [
+      "hyper_transit_island"
     ],
     "内单": [
       "xiaoai_course_schedule"
     ],
     "最终执行情况以车辆或": [
       "bmw_i3_cloud"
+    ],
+    "到基": [
+      "hyper_transit_island"
     ],
     "制作": [
       "bmw_i3_cloud",
@@ -114,6 +124,12 @@
     "更新失败保留上次数据及获取时间": [
       "bmw_i3_cloud"
     ],
+    "未用": [
+      "hyper_transit_island"
+    ],
+    "条纹": [
+      "guangshan_beiping"
+    ],
     "根标签需": [
       "xiaoai_course_schedule"
     ],
@@ -130,7 +146,8 @@
       "business"
     ],
     "确认": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "移量": [
       "calendar-lite"
@@ -153,6 +170,8 @@
       "business",
       "calendar-lite",
       "ecotag",
+      "guangshan_beiping",
+      "hyper_transit_island",
       "hyper-pick-up-code",
       "schedule_reminder",
       "weather",
@@ -161,6 +180,12 @@
     ],
     "自动识别外卖品牌并加载专属视觉资产": [
       "business"
+    ],
+    "自然息屏": [
+      "hyper_transit_island"
+    ],
+    "至南": [
+      "hyper_transit_island"
     ],
     "行显": [
       "bmw_i3_cloud"
@@ -179,6 +204,9 @@
     ],
     "负载的计算": [
       "uriroute_deviceinfo"
+    ],
+    "路测": [
+      "hyper_transit_island"
     ],
     "车辆能力和服务是否可用": [
       "bmw_i3_cloud"

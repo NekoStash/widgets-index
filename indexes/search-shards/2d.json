@@ -1,11 +1,18 @@
 {
   "shard": "2d",
-  "tokenCount": 68,
+  "tokenCount": 81,
   "tokens": {
+    "apk": [
+      "hyper_transit_island"
+    ],
     "dragon_scales_clock": [
       "dragon_scales_clock"
     ],
+    "sha": [
+      "hyper_transit_island"
+    ],
     "上面": [
+      "hyper_transit_island",
       "hyper-pick-up-code"
     ],
     "下载地址": [
@@ -29,6 +36,9 @@
     "为": [
       "bmw_i3_cloud",
       "ecotag"
+    ],
+    "交界": [
+      "hyper_transit_island"
     ],
     "令牌": [
       "bmw_i3_cloud"
@@ -71,7 +81,8 @@
       "uriroute_deviceinfo"
     ],
     "发布": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "可传入": [
       "bmw_i3_cloud"
@@ -98,8 +109,17 @@
       "calendar-lite",
       "schedule_reminder"
     ],
+    "坐地": [
+      "hyper_transit_island"
+    ],
+    "境不": [
+      "hyper_transit_island"
+    ],
     "外卖": [
       "business"
+    ],
+    "妙享": [
+      "guangshan_beiping"
     ],
     "宇宙": [
       "yuzhouhangxian"
@@ -112,6 +132,9 @@
     ],
     "层铺": [
       "calendar-lite"
+    ],
+    "屏壁": [
+      "guangshan_beiping"
     ],
     "属图": [
       "business"
@@ -129,7 +152,8 @@
       "yadea_car_control"
     ],
     "无需": [
-      "bmw_i3_cloud"
+      "bmw_i3_cloud",
+      "hyper_transit_island"
     ],
     "时时": [
       "xiaoai_course_schedule"
@@ -148,6 +172,12 @@
     ],
     "格的": [
       "ecotag"
+    ],
+    "段路": [
+      "hyper_transit_island"
+    ],
+    "独维": [
+      "hyper_transit_island"
     ],
     "用动": [
       "schedule_reminder"
@@ -193,6 +223,12 @@
     "讯模": [
       "uriroute_deviceinfo"
     ],
+    "请勿商用": [
+      "guangshan_beiping"
+    ],
+    "请安": [
+      "hyper_transit_island"
+    ],
     "超长": [
       "xiaoai_course_schedule"
     ],
@@ -202,11 +238,17 @@
     "过留": [
       "yuzhouhangxian"
     ],
+    "进度点来到两段路线的交界": [
+      "hyper_transit_island"
+    ],
     "造简": [
       "yuzhouhangxian"
     ],
     "预览图": [
       "ecotag"
+    ],
+    "黄昏狐耳": [
+      "guangshan_beiping"
     ],
     "齐到": [
       "calendar-lite"

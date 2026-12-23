@@ -1,14 +1,27 @@
 {
   "shard": "07",
-  "tokenCount": 55,
+  "tokenCount": 64,
   "tokens": {
+    "596": [
+      "guangshan_beiping"
+    ],
+    "api": [
+      "hyper_transit_island"
+    ],
     "check": [
       "music"
     ],
     "deviceinfo": [
       "uriroute_deviceinfo"
     ],
+    "libxposed": [
+      "hyper_transit_island"
+    ],
+    "v4": [
+      "hyper_transit_island"
+    ],
     "yun": [
+      "hyper_transit_island",
       "xiaoai_course_schedule"
     ],
     "上传": [
@@ -31,6 +44,9 @@
     ],
     "佬制": [
       "disordered-clock"
+    ],
+    "倾斜": [
+      "guangshan_beiping"
     ],
     "做到": [
       "kingxv"
@@ -55,6 +71,9 @@
     "在自": [
       "bmw_i3_cloud"
     ],
+    "在车上时": [
+      "hyper_transit_island"
+    ],
     "型号": [
       "bmw_i3_cloud"
     ],
@@ -77,11 +96,20 @@
       "business",
       "weather"
     ],
+    "想使": [
+      "hyper_transit_island"
+    ],
     "或者通过": [
       "weather"
     ],
     "按这": [
       "xiaoai_course_schedule"
+    ],
+    "挖孔": [
+      "guangshan_beiping"
+    ],
+    "换乘": [
+      "hyper_transit_island"
     ],
     "排版": [
       "schedule_reminder",
