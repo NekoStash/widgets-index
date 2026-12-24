@@ -4,6 +4,23 @@
   "limit": 20,
   "items": [
     {
+      "id": "xiaoai_course_schedule",
+      "name": "超级小爱课程表背屏",
+      "description": "超级小爱的课程表背屏组件：在小米 17 Pro 系列背屏显示课程提醒（配合课程表超级岛模块 + REAREye）",
+      "author": {
+        "login": "wangjianghe-h",
+        "name": "YUN GU",
+        "url": "https://github.com/wangjianghe-h",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/173790911?v=4",
+        "type": "User"
+      },
+      "updatedAt": "2026-12-24T08:58:16.000Z",
+      "repository": {
+        "fullName": "wangjianghe-h/xiaoai-course-backscreen",
+        "url": "https://github.com/wangjianghe-h/xiaoai-course-backscreen"
+      }
+    },
+    {
       "id": "hyper_transit_island",
       "name": "出行岛 · 公交地铁",
       "description": "出行岛 · 公交地铁，配合 HyperTransitIsland 和 REAREye 的小米背屏通知组件",
@@ -103,23 +120,6 @@
       "repository": {
         "fullName": "ghhccghk/Yadea_SubSceen_Card",
         "url": "https://github.com/ghhccghk/Yadea_SubSceen_Card"
-      }
-    },
-    {
-      "id": "xiaoai_course_schedule",
-      "name": "超级小爱课程表背屏",
-      "description": "超级小爱的课程表背屏组件：在小米 17 Pro 系列背屏显示课程提醒（配合课程表超级岛模块 + REAREye）",
-      "author": {
-        "login": "wangjianghe-h",
-        "name": "YUN GU",
-        "url": "https://github.com/wangjianghe-h",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/173790911?v=4",
-        "type": "User"
-      },
-      "updatedAt": "2026-10-30T15:19:58.000Z",
-      "repository": {
-        "fullName": "wangjianghe-h/xiaoai-course-backscreen",
-        "url": "https://github.com/wangjianghe-h/xiaoai-course-backscreen"
       }
     },
     {
