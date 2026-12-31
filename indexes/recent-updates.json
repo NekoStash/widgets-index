@@ -4,6 +4,23 @@
   "limit": 20,
   "items": [
     {
+      "id": "bmw_i3_cloud",
+      "name": "BMW 车型自定义车控",
+      "description": "基于UriRoute修改获取My BMW车辆信息并在小米背屏展示的组件",
+      "author": {
+        "login": "MiaowTIAN",
+        "name": "天喵",
+        "url": "https://github.com/MiaowTIAN",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200516595?v=4",
+        "type": "User"
+      },
+      "updatedAt": "2026-12-31T01:17:31.000Z",
+      "repository": {
+        "fullName": "MiaowTIAN/BMW_SubSceen_Card",
+        "url": "https://github.com/MiaowTIAN/BMW_SubSceen_Card"
+      }
+    },
+    {
       "id": "xiaoai_course_schedule",
       "name": "超级小爱课程表背屏",
       "description": "超级小爱的课程表背屏组件：在小米 17 Pro 系列背屏显示课程提醒（配合课程表超级岛模块 + REAREye）",
@@ -35,23 +52,6 @@
       "repository": {
         "fullName": "wangjianghe-h/hypertransit-backscreen",
         "url": "https://github.com/wangjianghe-h/hypertransit-backscreen"
-      }
-    },
-    {
-      "id": "bmw_i3_cloud",
-      "name": "BMW 车型自定义车控",
-      "description": "基于UriRoute修改获取My BMW车辆信息并在小米背屏展示的组件",
-      "author": {
-        "login": "Micromai01",
-        "name": "MicroMai",
-        "url": "https://github.com/Micromai01",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200516595?v=4",
-        "type": "User"
-      },
-      "updatedAt": "2026-12-21T09:45:01.000Z",
-      "repository": {
-        "fullName": "Micromai01/BMW_SubSceen_Card",
-        "url": "https://github.com/Micromai01/BMW_SubSceen_Card"
       }
     },
     {

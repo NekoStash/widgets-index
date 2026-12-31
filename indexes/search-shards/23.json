@@ -13,9 +13,6 @@
       "music",
       "weather"
     ],
-    "micromai01": [
-      "bmw_i3_cloud"
-    ],
     "play": [
       "music"
     ],
@@ -113,6 +110,9 @@
     ],
     "填写以下内容": [
       "hyper-pick-up-code"
+    ],
+    "天喵": [
+      "bmw_i3_cloud"
     ],
     "如果是竖屏": [
       "kingxv"

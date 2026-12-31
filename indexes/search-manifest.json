@@ -94,7 +94,7 @@
     {
       "shard": "10",
       "path": "indexes/search-shards/10.json",
-      "tokenCount": 80
+      "tokenCount": 81
     },
     {
       "shard": "11",
@@ -254,7 +254,7 @@
     {
       "shard": "30",
       "path": "indexes/search-shards/30.json",
-      "tokenCount": 93
+      "tokenCount": 92
     },
     {
       "shard": "31",

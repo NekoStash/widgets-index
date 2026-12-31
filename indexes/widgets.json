@@ -22,8 +22,8 @@
   {
     "id": "bmw_i3_cloud",
     "name": "BMW 车型自定义车控",
-    "authorName": "MicroMai",
-    "authorId": "Micromai01",
+    "authorName": "天喵",
+    "authorId": "MiaowTIAN",
     "description": "基于UriRoute修改获取My BMW车辆信息并在小米背屏展示的组件",
     "latestReleaseTag": "v1.5",
     "latestReleasePublishedAt": "2026-12-18T08:56:19.000Z",
